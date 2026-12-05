@@ -1,36 +1,7 @@
 [
   {
-    "id": "084bfe6f053cac24",
-    "date": "2026-12-04T17:57:01.946205+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "CVE CVE-2026-124286: Erlang/OTP TLS Client Bypassed Certificate Verification for 12 Years",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years",
-    "target": "CVE CVE-2026-124286",
-    "type": "Vulnerability",
-    "severity": "Medium",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years"
-      }
-    ]
-  },
-  {
     "id": "e368aceb62fc43f5",
-    "date": "2026-12-04T17:57:01.946062+00:00",
+    "date": "2026-12-05T00:57:27.397027+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -59,7 +30,7 @@
   },
   {
     "id": "a91c614f2b078726",
-    "date": "2026-12-04T17:57:01.945954+00:00",
+    "date": "2026-12-05T00:57:27.396955+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -88,7 +59,7 @@
   },
   {
     "id": "3cc1385c6f00a76f",
-    "date": "2026-12-04T17:57:01.945841+00:00",
+    "date": "2026-12-05T00:57:27.396865+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -117,7 +88,7 @@
   },
   {
     "id": "7e749727103649ab",
-    "date": "2026-12-04T17:57:01.945734+00:00",
+    "date": "2026-12-05T00:57:27.396792+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -146,7 +117,7 @@
   },
   {
     "id": "a4d0d1ddae59374b",
-    "date": "2026-12-04T17:57:01.945617+00:00",
+    "date": "2026-12-05T00:57:27.396713+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -174,23 +145,23 @@
     ]
   },
   {
-    "id": "36e0c0380f5ed76f",
-    "date": "2026-12-04T17:57:01.945502+00:00",
+    "id": "fc3e0d1ac4ad2490",
+    "date": "2026-12-05T00:57:27.396634+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
     "category": "",
-    "title": "Drupal Under Attack: RCE and Access Bypass Exploited in 7 Days CYBERSEC CRITICAL",
-    "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-    "article_text": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. Last week, Drupal patched a remote code execution (RCE) flaw (tracked as CVE-2026-132165 / Fail2Install ) that lets anonymous users take over vulnerable sites by abusing the Drupal installer. While the security issue wasn't initially flagged as being abused in the wild, an update to the original security advisory warned that threat actors began exploiting it one day after patches were released. The new security issue ( CVE-2026-136716 ), patched one week later, addresses attack vectors that were left unpatched and also lets attackers hijack vulnerable Drupal sites. \"However, certain sites in unusual or incomplete install states remain vulnerable to site takeover following that advisory, including production sites. It is not apparent in the user interface if a site is in the affected vulnerable state, and sites that are already compromised may no longer be in the vulnerable state,\" Drupal said on Wednesday. \"This is being exploited in the wild. Any site that left its installer remotely accessible following SA-CORE-2026-017 may still have been compromised.\" While it has yet to share further details regarding these attacks, Drupal warned users that any unsecured website may have been compromised and advised admins to ensure the user 1 email address is one they control, and to consider resetting it. They should also check site logs for unauthorized access, focusing on unexpected changes to or by the user 1 account, and follow this guide if they find evidence the site may have been compromised. Those who can't immediately upgrade to Drupal 10.6.23 , 11.3.23 , or 11.4.14 should secure the installer on all new and existing sites by blocking access to /core/install.php in the web server configuration or the .htaccess file in the web root. The US Cybersecurity and Infrastructure Security Agency (CISA) has flagged six Drupal security flaws as being abused in the wild since November 2021, two of which have also been exploited in ransomware attacks. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Hackers now exploit critical Drupal RCE flaw to hijack sites Drupal patches critical RCE flaw, warns exploits may surface quickly Apache warns of Roller RCE vulnerability exploited in attacks CISA says max severity GitLab flaw now exploited in the wild SAP confirms security incident after suspicious GitHub activity OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug New NFS2ROOT Linux flaw can let attackers gain root privileges Pentest overhead eating your margin? See how PentestPad’s self-hosted AI speeds up the engagement. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Is your infrastructure under control? Discover unified management for virtual machines and physical infrastructure. Stop chasing container CVEs. See how to eliminate up to 99.9% without changing your code Read our posting guidelinese to learn what content is prohibited.",
+    "title": "CRITICAL Millions of WordPress Sites at Risk: Flaw in Most Popular Caching Plugin",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
     "quick_summary": [
       "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
     ],
-    "link": "https://deafnews.it/en/news/cybersecurity/drupal-under-attack-rce-and-access-bypass-exploited-in-7-days",
-    "target": "Drupal",
-    "type": "Vulnerability",
+    "link": "https://deafnews.it/en/news/cybersecurity/millions-of-wordpress-sites-at-risk-flaw-in-most-popular-caching-plugin",
+    "target": "CRITICAL Millions WordPress Sites",
+    "type": "General Cybersecurity",
     "severity": "Critical",
     "sources": [
       "DeafNews"
@@ -198,17 +169,13 @@
     "links": [
       {
         "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/drupal-under-attack-rce-and-access-bypass-exploited-in-7-days"
-      },
-      {
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+        "url": "https://deafnews.it/en/news/cybersecurity/millions-of-wordpress-sites-at-risk-flaw-in-most-popular-caching-plugin"
       }
     ]
   },
   {
     "id": "9d660c509dd37d8e",
-    "date": "2026-12-04T17:57:01.945350+00:00",
+    "date": "2026-12-05T00:57:27.396552+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -237,7 +204,7 @@
   },
   {
     "id": "0303cfa185468923",
-    "date": "2026-12-04T17:57:01.945225+00:00",
+    "date": "2026-12-05T00:57:27.396471+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -266,7 +233,7 @@
   },
   {
     "id": "1a1de0a7d7a3db5e",
-    "date": "2026-12-04T17:57:01.945101+00:00",
+    "date": "2026-12-05T00:57:27.396391+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -295,7 +262,7 @@
   },
   {
     "id": "5a89fbec578d6d7a",
-    "date": "2026-12-04T17:57:01.944948+00:00",
+    "date": "2026-12-05T00:57:27.396312+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -323,8 +290,37 @@
     ]
   },
   {
+    "id": "b8284e76644ac2f5",
+    "date": "2026-12-05T00:57:27.396230+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "CVE-2026-124286: Erlang/OTP TLS Client Bypassed Certificate Verification for 12 Years CYBERSEC CVE",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years",
+    "target": "CVE-2026-124286",
+    "type": "Vulnerability",
+    "severity": "Medium",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years"
+      }
+    ]
+  },
+  {
     "id": "7281c0551d9193d6",
-    "date": "2026-12-04T17:57:01.944694+00:00",
+    "date": "2026-12-05T00:57:27.396139+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -353,7 +349,7 @@
   },
   {
     "id": "bdb3b17c42c4539a",
-    "date": "2026-12-04T17:57:01.943237+00:00",
+    "date": "2026-12-05T00:57:27.395094+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -382,7 +378,7 @@
   },
   {
     "id": "4e3bd4fceebf6614",
-    "date": "2026-12-04T17:57:00.616995+00:00",
+    "date": "2026-12-05T00:57:26.227736+00:00",
     "source": "InfoStealers Weekly Reports",
     "quality": "High",
     "scope": "Weekly",
@@ -519,7 +515,7 @@
   },
   {
     "id": "eb35c620a8e71c9d",
-    "date": "2026-12-04T17:56:59.501602+00:00",
+    "date": "2026-12-05T00:57:25.220833+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -548,7 +544,7 @@
   },
   {
     "id": "532d0d5c71b457a5",
-    "date": "2026-12-04T17:56:59.501471+00:00",
+    "date": "2026-12-05T00:57:25.220749+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -577,7 +573,7 @@
   },
   {
     "id": "82c8e68ba59d3d1b",
-    "date": "2026-12-04T17:56:59.501329+00:00",
+    "date": "2026-12-05T00:57:25.220664+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -606,7 +602,7 @@
   },
   {
     "id": "553bc2222468cad2",
-    "date": "2026-12-04T17:56:59.501205+00:00",
+    "date": "2026-12-05T00:57:25.220581+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -635,7 +631,7 @@
   },
   {
     "id": "21e5c9c667e6b7f5",
-    "date": "2026-12-04T17:56:59.501085+00:00",
+    "date": "2026-12-05T00:57:25.220499+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -664,7 +660,7 @@
   },
   {
     "id": "26b860ce4faafa2b",
-    "date": "2026-12-04T17:56:59.500899+00:00",
+    "date": "2026-12-05T00:57:25.220367+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -693,7 +689,7 @@
   },
   {
     "id": "3bb68829658965e7",
-    "date": "2026-12-04T17:56:59.500765+00:00",
+    "date": "2026-12-05T00:57:25.220279+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -722,7 +718,7 @@
   },
   {
     "id": "968013d0c23af379",
-    "date": "2026-12-04T17:56:59.500633+00:00",
+    "date": "2026-12-05T00:57:25.220193+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -751,7 +747,7 @@
   },
   {
     "id": "f8743bc3f38fe8c6",
-    "date": "2026-12-04T17:56:59.500488+00:00",
+    "date": "2026-12-05T00:57:25.220097+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -784,7 +780,7 @@
   },
   {
     "id": "e7cda4f47d680ca2",
-    "date": "2026-12-04T17:56:59.500064+00:00",
+    "date": "2026-12-05T00:57:25.219796+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -813,7 +809,7 @@
   },
   {
     "id": "ea58ea87a4eb33b1",
-    "date": "2026-12-04T17:56:59.499922+00:00",
+    "date": "2026-12-05T00:57:25.219699+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -842,7 +838,7 @@
   },
   {
     "id": "53b96c881162f7e6",
-    "date": "2026-12-04T17:56:59.499755+00:00",
+    "date": "2026-12-05T00:57:25.219578+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -871,7 +867,7 @@
   },
   {
     "id": "fbdb3b7b4342b396",
-    "date": "2026-12-04T17:56:59.499626+00:00",
+    "date": "2026-12-05T00:57:25.219488+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -900,7 +896,7 @@
   },
   {
     "id": "a9aa6e6e0baa6e54",
-    "date": "2026-12-04T17:56:59.499488+00:00",
+    "date": "2026-12-05T00:57:25.219402+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -929,7 +925,7 @@
   },
   {
     "id": "717dadae5be026fd",
-    "date": "2026-12-04T17:56:59.499323+00:00",
+    "date": "2026-12-05T00:57:25.219315+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -958,7 +954,7 @@
   },
   {
     "id": "9bd48e0f31a4e45f",
-    "date": "2026-12-04T17:56:59.499195+00:00",
+    "date": "2026-12-05T00:57:25.219232+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -987,7 +983,7 @@
   },
   {
     "id": "70b2058ef5fe0b35",
-    "date": "2026-12-04T17:56:59.499071+00:00",
+    "date": "2026-12-05T00:57:25.219149+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1016,7 +1012,7 @@
   },
   {
     "id": "8463bcbf71e3e226",
-    "date": "2026-12-04T17:56:59.498933+00:00",
+    "date": "2026-12-05T00:57:25.219054+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1045,7 +1041,7 @@
   },
   {
     "id": "844b142170639cac",
-    "date": "2026-12-04T17:56:59.498803+00:00",
+    "date": "2026-12-05T00:57:25.218961+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1074,7 +1070,7 @@
   },
   {
     "id": "d89602dc3a1cdaf0",
-    "date": "2026-12-04T17:56:59.498669+00:00",
+    "date": "2026-12-05T00:57:25.218843+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1103,7 +1099,7 @@
   },
   {
     "id": "aa89a094d0ca93c1",
-    "date": "2026-12-04T17:56:59.498517+00:00",
+    "date": "2026-12-05T00:57:25.218758+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1132,7 +1128,7 @@
   },
   {
     "id": "e5e5b88574f93e2e",
-    "date": "2026-12-04T17:56:59.498301+00:00",
+    "date": "2026-12-05T00:57:25.218660+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1161,7 +1157,7 @@
   },
   {
     "id": "c12daa39853bca42",
-    "date": "2026-12-04T17:56:59.498085+00:00",
+    "date": "2026-12-05T00:57:25.218536+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1190,7 +1186,7 @@
   },
   {
     "id": "e904881fe150a42b",
-    "date": "2026-12-04T17:56:59.497844+00:00",
+    "date": "2026-12-05T00:57:25.218387+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1219,7 +1215,7 @@
   },
   {
     "id": "c70dd7a71bfcca42",
-    "date": "2026-12-04T17:56:58.962371+00:00",
+    "date": "2026-12-05T00:57:24.373845+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1248,7 +1244,7 @@
   },
   {
     "id": "1b3f2a6dbe3f6c10",
-    "date": "2026-12-04T17:56:58.962168+00:00",
+    "date": "2026-12-05T00:57:24.373702+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1281,7 +1277,7 @@
   },
   {
     "id": "13093724071ab446",
-    "date": "2026-12-04T17:56:58.962033+00:00",
+    "date": "2026-12-05T00:57:24.373607+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1310,7 +1306,7 @@
   },
   {
     "id": "da1f44ab3e7f302c",
-    "date": "2026-12-04T17:56:58.961846+00:00",
+    "date": "2026-12-05T00:57:24.373483+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1339,7 +1335,7 @@
   },
   {
     "id": "9451f5fe52ca7f8e",
-    "date": "2026-12-04T17:56:58.961710+00:00",
+    "date": "2026-12-05T00:57:24.373393+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1368,7 +1364,7 @@
   },
   {
     "id": "2019efe145d14de8",
-    "date": "2026-12-04T17:56:58.961563+00:00",
+    "date": "2026-12-05T00:57:24.373300+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1397,7 +1393,7 @@
   },
   {
     "id": "e8d5f0047181f3dc",
-    "date": "2026-12-04T17:56:58.961294+00:00",
+    "date": "2026-12-05T00:57:24.373205+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1426,7 +1422,7 @@
   },
   {
     "id": "d16503c0686e870e",
-    "date": "2026-12-04T17:56:58.960927+00:00",
+    "date": "2026-12-05T00:57:24.373055+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1455,7 +1451,7 @@
   },
   {
     "id": "6d0727b4b0ae92fb",
-    "date": "2026-12-04T17:56:58.960726+00:00",
+    "date": "2026-12-05T00:57:24.372954+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1484,7 +1480,7 @@
   },
   {
     "id": "1a7b1924f91b9303",
-    "date": "2026-12-04T17:56:58.960576+00:00",
+    "date": "2026-12-05T00:57:24.372842+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1513,7 +1509,7 @@
   },
   {
     "id": "b7a10700c9a3446c",
-    "date": "2026-12-04T17:56:58.960406+00:00",
+    "date": "2026-12-05T00:57:24.372747+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1547,7 +1543,7 @@
   },
   {
     "id": "014a2de137c71449",
-    "date": "2026-12-04T17:56:58.960261+00:00",
+    "date": "2026-12-05T00:57:24.372649+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1565,8 +1561,7 @@
     "type": "General Cybersecurity",
     "severity": "Critical",
     "sources": [
-      "CyberNews Security",
-      "BleepingComputer"
+      "CyberNews Security"
     ],
     "links": [
       {
@@ -1581,7 +1576,7 @@
   },
   {
     "id": "56d258cc58492d86",
-    "date": "2026-12-04T17:56:58.960116+00:00",
+    "date": "2026-12-05T00:57:24.372548+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1610,7 +1605,7 @@
   },
   {
     "id": "be534cb5b303de53",
-    "date": "2026-12-04T17:56:58.959832+00:00",
+    "date": "2026-12-05T00:57:24.372337+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1639,7 +1634,7 @@
   },
   {
     "id": "69f269e0e2ba1b09",
-    "date": "2026-12-04T17:56:58.959562+00:00",
+    "date": "2026-12-05T00:57:24.372141+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1668,7 +1663,7 @@
   },
   {
     "id": "ef71d982c56dadc4",
-    "date": "2026-12-04T17:56:58.959305+00:00",
+    "date": "2026-12-05T00:57:24.371967+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1697,7 +1692,7 @@
   },
   {
     "id": "34ab2d7653777bde",
-    "date": "2026-12-04T17:56:58.959046+00:00",
+    "date": "2026-12-05T00:57:24.371768+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1734,7 +1729,7 @@
   },
   {
     "id": "11c2a7b33dbb35ea",
-    "date": "2026-12-04T17:56:58.958130+00:00",
+    "date": "2026-12-05T00:57:24.371092+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1767,7 +1762,7 @@
   },
   {
     "id": "2be4493d75397621",
-    "date": "2026-12-04T17:56:58.957789+00:00",
+    "date": "2026-12-05T00:57:24.370809+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1791,6 +1786,242 @@
       {
         "source": "CyberNews Security",
         "url": "https://cybernews.com/personal-data-leak-check/"
+      }
+    ]
+  },
+  {
+    "id": "08cd9eea4bb20b40",
+    "date": "2026-12-05T00:30:35+00:00",
+    "source": "HackRead",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+    "summary": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+    "article_text": "",
+    "quick_summary": [
+      "prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+    "target": "Bronx Man Arrested Million",
+    "type": "Phishing / Scam",
+    "severity": "Low",
+    "sources": [
+      "HackRead"
+    ],
+    "links": [
+      {
+        "source": "HackRead",
+        "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/"
+      }
+    ]
+  },
+  {
+    "id": "816af97fcc4d1da0",
+    "date": "2026-12-04T21:56:42+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "article_text": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. G.SKILL is a popular manufacturer of high-performance computer memory and gaming peripherals, particularly among PC enthusiasts and gamers. On Friday, a reader alerted BleepingComputer that software download links on G.SKILL's official website, gskill.com, had been modified to point to an external domain, gskill[.]cfd. The reader discovered the suspicious download links after the uBlock Origin browser extension blocked access to the external domain. The reader also found that the domain was registered on December 1, 2026, through NiceNIC, and is hosted on a server at the 91.219.238[.]66 IP address in Hungary. An archived copy of the software download page from November 23, 2026, shows that the files were previously hosted on G.SKILL's official domain. Other G.SKILL customers have also reported suspicious download links on Reddit, with one user saying unfamiliar applications appeared in their Windows startup programs after installing the lighting control software. Another Reddit thread warns users about the compromised download links, with at least one commenter reporting that they fell victim to the attack. BleepingComputer independently confirmed that the download links on G.SKILL's website had been modified and that the external domain is distributing malware. The modified download links point to ZIP archives containing an unsigned MSI installer that installs files into a folder named \"TechMaxliteTechSoft\" and is configured to launch the installed software automatically. An analysis of a malicious installer masquerading as G.SKILL's Trident Z Lighting Control software found that it abuses a digitally signed executable from Twake Desktop, a legitimate cloud file synchronization application. However, rather than modifying the Twake.exe executable, the threat actors have modified the application's app.asar archive ( VirusTotal ), located in its \"resources\" subfolder. The archive contains a trojanized gui/main.js JavaScript file ( VirusTotal ) that is automatically loaded by Twake.exe when launched, allowing the attackers to execute their malware through a legitimate, digitally signed program. When launched, the malware configures the executable to automatically start when users log into Windows and generates a unique identifier for the infected device. The malware then connects to a command-and-control server at privatel11ayer[.]com and sends the computer name, Windows username, victim identifier, and what appear to be campaign identifiers. One of these identifiers, \"gskill03,\" is stored in a text file bundled with the installer, likely allowing the threat actors to track infections originating from G.SKILL's website. The malware checks for new commands approximately every three minutes, allowing the threat actors to remotely execute JavaScript code and download and launch additional malware on infected devices. At this time, it is unclear when G.SKILL's website was compromised, how many users downloaded the malicious installers, or what additional malware may have been deployed in the attacks. Users should avoid downloading software from G.SKILL's website until the issue is resolved. Those who installed the malicious software should treat their computers as compromised, disconnect them from the network, scan for additional malware, and change their passwords from a clean device. Ideally, impacted users should perform a clean installation of Windows, as it is unknown what additional commands or malware the attackers may have executed on the device. BleepingComputer contacted G.SKILL about the compromised download links but has not received a response. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Microsoft’s Agent Framework PyPI package compromised to steal credentials Cursor confirms security breach led to malicious Claude Code extension Hackers backdoor Linux servers using trojanized CWP web server Hackers hijack cPGuard autoupdate to deploy backdoor, steal data LiteLLM release pipeline hacked to distribute info-stealer malware Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules Microsoft rolls out Entra ID ",
+    "quick_summary": [
+      "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices.",
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk, ISNET vendor relevance",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "target": "G.SKILL",
+    "type": "Data Leak / Breach",
+    "severity": "Critical",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+      }
+    ]
+  },
+  {
+    "id": "971dd84b3c5c0070",
+    "date": "2026-12-04T21:00:00+00:00",
+    "source": "The Record",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+    "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+    "article_text": "",
+    "quick_summary": [
+      "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+    "target": "American Bar Association",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "The Record"
+    ],
+    "links": [
+      {
+        "source": "The Record",
+        "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+      }
+    ]
+  },
+  {
+    "id": "ac21676b661f3ee2",
+    "date": "2026-12-04T20:39:25+00:00",
+    "source": "Dark Reading",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+    "article_text": "",
+    "quick_summary": [
+      "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "Risk: general cybersecurity update",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "target": "Millions PLCs Risk CODESYS",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "Dark Reading"
+    ],
+    "links": [
+      {
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
+      }
+    ]
+  },
+  {
+    "id": "3caa3e1d35d4ded0",
+    "date": "2026-12-04T19:18:19+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "article_text": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. The activity was observed just one day after the public disclosure, according to data from offensive security company watchTowr. “The watchTowr team is rapidly reacting to CVE-2026-136858 across our client base, a recently disclosed Authentication Bypass vulnerability affecting JetBrains TeamCity,” the security company warned . “Only one day after initial disclosure, watchTowr Intel is already observing attempted in-the-wild exploitation, trying to take over build agents.” The researchers explained that exploitation requires guessing a build agent ID, although this is not a real obstacle because these IDs typically start at \"1\" and are relatively easy to predict. TeamCity On-Premises is the self-hosted edition of JetBrains’ platform for software build and release automation, used by developers to compile code, run tests, and automatically deploy software. A build agent is the worker software that runs the job the TeamCity server assigns it. CVE-2026-136858 allows an attacker to impersonate a worker the server already trusts and receive jobs intended for it. This could expose credentials passed to those jobs or let an attacker report false build results or return modified output files that could execute attacker-supplied code when used in later builds. JetBrains published a bulletin on December 2, “strongly recommending” that all users update to versions 2026.1.7, 2026.2.3, and 2026.3, which address the issue. The flaw affects all TeamCity On-Premises versions before those versions. JetBrains also offers a security patch plugin for 2021.2 and later that can be installed without restarting the server. On 2026.2.2 and later, TeamCity can install the patch unattended if automatic security patch installation is enabled. TeamCity Cloud has already received the fix, so cloud customers need to take no action. The vendor’s bulletin notes that they have observed no active exploitation of the flaw, but shares two signs of suspicious activity administrators should check for. Users should check teamcity-server.log entries for the line ‘of the existing agent, but different authorization token .’ The second signal is the presence of a non-empty token, which may indicate a takeover attempt. If such a token is found, it is recommended to check the agent’s connection history, source IP, and builds around the timestamp to determine whether the attempt succeeded. If exploitation is suspected, JetBrains advises preserving logs and build results, patching the server, rotating credentials passed to potentially affected builds, and treating their artifacts as untrusted until verified. An additional mitigation provided in the bulletin is to restrict ‘/app/agents’ and its subpaths to the expected source IPs of legitimate build agents. In September 2026, CISA warned federal agencies that ransomware operators were targeting another JetBrains TeamCity On-Premises vulnerability, CVE-2026-63077, to execute arbitrary OS commands on targets. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. OpenEMR healthcare software bugs exploited for credential theft Hackers exploit new Acronis Backup vulnerability in the wild Acronis warns of actively exploited flaw in its cPanel backup plugin Hackers exploit critical WordPress WP Rocket flaw to breach sites Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules Microsoft rolls out Entra ID MFA checks to block automated fraud CISA orders federal agencies to patch HFS servers by Thursday Check your company's dark web exposure with five Webz.io APIs and $5 in free credits every month. Overdue a password health-check? Audit your Active Directory for free Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Do you know how your teams use AI agents? Gain visibility with NordLayer AI Scout Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Read our posting guidelinese to learn what content is prohibited.",
+    "quick_summary": [
+      "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents.",
+      "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "target": "Critical JetBrains TeamCity",
+    "type": "Ransomware",
+    "severity": "Critical",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      }
+    ]
+  },
+  {
+    "id": "a9470bf6b4e47a41",
+    "date": "2026-12-04T18:49:18+00:00",
+    "source": "HackRead",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+    "summary": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+    "article_text": "",
+    "quick_summary": [
+      "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+    "target": "Deploy Healthcare Fax API",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "HackRead"
+    ],
+    "links": [
+      {
+        "source": "HackRead",
+        "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/"
+      }
+    ]
+  },
+  {
+    "id": "18bbb02b144c310c",
+    "date": "2026-12-04T18:09:49+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "article_text": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. The announcement comes amid growing concerns over an undisclosed cryptographic discovery that artificial intelligence companies reported to the U.S. government. In an announcement published Thursday , Google says it plans to stop trusting certificate authority (CA) keys using ECDSA P-256, also known as secp256r1, starting March 15, 2027. P-256 is a widely used form of elliptic curve cryptography (ECC), which helps secure communications and verify digital signatures using smaller cryptographic keys than traditional methods like RSA. When visiting a website over HTTPS, browsers use digital certificates to verify the website's identity before establishing an encrypted connection. These certificates are digitally signed by trusted organizations known as certificate authorities, allowing browsers to verify their authenticity. If an attacker can break the cryptography protecting a certificate authority's private key, they could create certificates that impersonate legitimate websites. BleepingComputer's analysis found that numerous prominent websites currently use certificate chains containing P-256 CA keys, including Google, Cloudflare, OpenAI, ChatGPT, xAI, Grok, Anthropic's API, and the FBI. Google says it has already contacted certificate authorities using the affected keys and advises website operators to work with their certificate authority or hosting provider to obtain replacement certificates before the March deadline. After that date, Chrome will display a full-page security warning to users who visit websites using impacted certificate chains. While Google's restrictions specifically target CA keys, the company is also strongly encouraging website operators to replace their own ECDSA P-256 server keys and adopt hybrid ML-KEM key agreement to protect HTTPS traffic against emerging threats. Google is also working with certificate authorities to introduce support for Merkle Tree Certificates (MTCs) early next year, enabling websites to authenticate themselves using post-quantum cryptography. This announcement comes after a warning issued Wednesday by the U.S. National Security Agency (NSA) , urging operators of national security systems to accelerate their migration to post-quantum cryptography. The NSA said AI companies had disclosed recent discoveries affecting the security of cryptographic systems currently in use, but did not identify the affected algorithms or provide details. While the NSA encourages organizations to speed up their migration to post-quantum cryptography, a joint statement by ONCD, NSA, and CISA published the same day sought to reassure organizations about the security of existing cryptographic systems. \"Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography,\" the joint statement reads . \"However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.\" Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and SpaceX also issued a joint statement on Wednesday. In an X post, Cloudflare CEO Matthew Prince also said the company had been briefed on a discovery and urged organizations to take the warnings seriously. \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards,\" reads Prince's post . On Thursday, the UK's National Cyber Security Centre (NCSC) also confirmed that a recent discovery affects cryptographic algorithms currently in use and is separate from Anthropic's recently published research into a theoretical quantum attack on next-generation cryptography. As reported by The Record , NCSC Chief Technology Officer Ollie Whitehouse said the agency learned of the discovery from its U.S. counterpart through classified channels. However, Whitehouse declined to identify the affected algorithms and said there was no immediate ",
+    "quick_summary": [
+      "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.",
+      "Risk: ISNET vendor relevance",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "target": "Google Chrome ECDSA P-256",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      }
+    ]
+  },
+  {
+    "id": "36e0c0380f5ed76f",
+    "date": "2026-12-04T17:57:01.945502+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "Drupal Under Attack: RCE and Access Bypass Exploited in 7 Days CYBERSEC CRITICAL",
+    "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+    "article_text": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. Last week, Drupal patched a remote code execution (RCE) flaw (tracked as CVE-2026-132165 / Fail2Install ) that lets anonymous users take over vulnerable sites by abusing the Drupal installer. While the security issue wasn't initially flagged as being abused in the wild, an update to the original security advisory warned that threat actors began exploiting it one day after patches were released. The new security issue ( CVE-2026-136716 ), patched one week later, addresses attack vectors that were left unpatched and also lets attackers hijack vulnerable Drupal sites. \"However, certain sites in unusual or incomplete install states remain vulnerable to site takeover following that advisory, including production sites. It is not apparent in the user interface if a site is in the affected vulnerable state, and sites that are already compromised may no longer be in the vulnerable state,\" Drupal said on Wednesday. \"This is being exploited in the wild. Any site that left its installer remotely accessible following SA-CORE-2026-017 may still have been compromised.\" While it has yet to share further details regarding these attacks, Drupal warned users that any unsecured website may have been compromised and advised admins to ensure the user 1 email address is one they control, and to consider resetting it. They should also check site logs for unauthorized access, focusing on unexpected changes to or by the user 1 account, and follow this guide if they find evidence the site may have been compromised. Those who can't immediately upgrade to Drupal 10.6.23 , 11.3.23 , or 11.4.14 should secure the installer on all new and existing sites by blocking access to /core/install.php in the web server configuration or the .htaccess file in the web root. The US Cybersecurity and Infrastructure Security Agency (CISA) has flagged six Drupal security flaws as being abused in the wild since November 2021, two of which have also been exploited in ransomware attacks. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Hackers now exploit critical Drupal RCE flaw to hijack sites Drupal patches critical RCE flaw, warns exploits may surface quickly Apache warns of Roller RCE vulnerability exploited in attacks CISA says max severity GitLab flaw now exploited in the wild SAP confirms security incident after suspicious GitHub activity OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug New NFS2ROOT Linux flaw can let attackers gain root privileges Pentest overhead eating your margin? See how PentestPad’s self-hosted AI speeds up the engagement. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Is your infrastructure under control? Discover unified management for virtual machines and physical infrastructure. Stop chasing container CVEs. See how to eliminate up to 99.9% without changing your code Read our posting guidelinese to learn what content is prohibited.",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://deafnews.it/en/news/cybersecurity/drupal-under-attack-rce-and-access-bypass-exploited-in-7-days",
+    "target": "Drupal",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/cybersecurity/drupal-under-attack-rce-and-access-bypass-exploited-in-7-days"
+      },
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
       }
     ]
   },
@@ -2852,7 +3083,7 @@
     "category": "",
     "title": "Hackers now exploiting critical Veeam flaws patched in August",
     "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-    "article_text": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. The flaws, tracked as CVE-2026-58072 and CVE-2026-58073 and reported through HackerOne, were found in the Veeam Service Provider Console, a Windows-based centralized management and monitoring platform that Managed Service Providers (MSPs) use to manage Veeam backup and disaster recovery operations. Threat actors with low privileges can exploit the first security issue to write arbitrary files on the management server to gain remote code execution, while the second allows unauthenticated attackers to impersonate a managed agent and obtain that agent's credentials. Veeam released security updates in August and said they affect Veeam Service Provider Console 9.2.1.33875 and all earlier version 9 builds. The company advised customers to upgrade their Veeam Service Provider Console deployments to version 9.3.0.35057 , which addresses the two flaws. While Veeam's August advisory has not yet tagged the two vulnerabilities as exploited in the wild, the Canadian Centre for Cyber Security warned earlier this week that attackers have started actively exploiting them. \"Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild,\" the Cyber Center said , urging administrators to secure their systems. Veeam security flaws are often exploited in attacks, with ransomware groups having told BleepingComputer in the past that they target Veeam backup servers because it lets them steal sensitive data and block restoration efforts by deleting backups. Multiple ransomware operations (including the Akira, Fog , and Frag gangs) weaponized a critical Veeam Backup & Replication (VBR) RCE flaw (CVE-2024-40711) two years ago. The Cuba ransomware gang and the financially motivated FIN7 threat group (which has often collaborated with the Maze, Egregor, Conti, REvil, and BlackBasta ransomware groups) have also been linked to attacks targeting VBR security flaws. In total, the Cybersecurity and Infrastructure Security Agency (CISA) has flagged four Veeam Backup & Replication flaws as actively exploited in ransomware attacks since December 2022. Veeam says that more than 550,000 customers worldwide use its products, including 74% of Global 2,000 firms and 82% of Fortune 500 companies. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. OpenEMR healthcare software bugs exploited for credential theft Hackers exploit new Acronis Backup vulnerability in the wild Acronis warns of actively exploited flaw in its cPanel backup plugin Microsoft: November Windows updates break Autodesk cloud sync Microsoft: Recent Windows updates cause boot issues on some PCs Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules Microsoft rolls out Entra ID MFA checks to block automated fraud CISA orders federal agencies to patch HFS servers by Thursday Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Do you know how your teams use AI agents? Gain visibility with NordLayer AI Scout Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Overdue a password health-check? Audit your Active Directory for free Check your company's dark web exposure with five Webz.io APIs and $5 in free credits every month. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. The flaws, tracked as CVE-2026-58072 and CVE-2026-58073 and reported through HackerOne, were found in the Veeam Service Provider Console, a Windows-based centralized management and monitoring platform that Managed Service Providers (MSPs) use to manage Veeam backup and disaster recovery operations. Threat actors with low privileges can exploit the first security issue to write arbitrary files on the management server to gain remote code execution, while the second allows unauthenticated attackers to impersonate a managed agent and obtain that agent's credentials. Veeam released security updates in August and said they affect Veeam Service Provider Console 9.2.1.33875 and all earlier version 9 builds. The company advised customers to upgrade their Veeam Service Provider Console deployments to version 9.3.0.35057 , which addresses the two flaws. While Veeam's August advisory has not yet tagged the two vulnerabilities as exploited in the wild, the Canadian Centre for Cyber Security warned earlier this week that attackers have started actively exploiting them. \"Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild,\" the Cyber Center said , urging administrators to secure their systems. Veeam security flaws are often exploited in attacks, with ransomware groups having told BleepingComputer in the past that they target Veeam backup servers because it lets them steal sensitive data and block restoration efforts by deleting backups. Multiple ransomware operations (including the Akira, Fog , and Frag gangs) weaponized a critical Veeam Backup & Replication (VBR) RCE flaw (CVE-2024-40711) two years ago. The Cuba ransomware gang and the financially motivated FIN7 threat group (which has often collaborated with the Maze, Egregor, Conti, REvil, and BlackBasta ransomware groups) have also been linked to attacks targeting VBR security flaws. In total, the Cybersecurity and Infrastructure Security Agency (CISA) has flagged four Veeam Backup & Replication flaws as actively exploited in ransomware attacks since December 2022. Veeam says that more than 550,000 customers worldwide use its products, including 74% of Global 2,000 firms and 82% of Fortune 500 companies. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Critical JetBrains TeamCity flaw exploited to hijack build agents OpenEMR healthcare software bugs exploited for credential theft Hackers exploit new Acronis Backup vulnerability in the wild Acronis warns of actively exploited flaw in its cPanel backup plugin Microsoft: November Windows updates break Autodesk cloud sync Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules Microsoft rolls out Entra ID MFA checks to block automated fraud CISA orders federal agencies to patch HFS servers by Thursday Check your company's dark web exposure with five Webz.io APIs and $5 in free credits every month. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Do you know how your teams use AI agents? Gain visibility with NordLayer AI Scout Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Overdue a password health-check? Audit your Active Directory for free Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.",
       "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
@@ -26867,238 +27098,6 @@
       {
         "source": "The Hacker News",
         "url": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html"
-      }
-    ]
-  },
-  {
-    "id": "1bee2801a9fc465c",
-    "date": "2026-11-19T14:33:06+00:00",
-    "source": "The Hacker News",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
-    "summary": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a site takeover or remote code execution, and the project rates the vulnerable configurations as uncommon. Fixed releases for all supported branches shipped yesterday. The Drupal Security Team disclosed",
-    "article_text": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a site takeover or remote code execution, and the project rates the vulnerable configurations as uncommon. Fixed releases for all supported branches shipped yesterday. The Drupal Security Team disclosed the flaw, tracked as CVE-2026-132165, yesterday and rated it critical, 18 out of 25 on the project's risk scale. The installer ships in every copy of Drupal core as the file /core/install.php and stays on the site after installation. Core's default .htaccess rules do not block requests to it, so blocking it is left to each site. No attacks are reported in the security advisory , which rates exploitation as complex and records an existing proof-of-concept exploit. Some exploit paths are blocked where the web server cannot write to or change permissions on settings.php. The team had told site owners in an advance notice earlier this week to set aside time for the update, warning that exploits may be developed within hours or days. Every release below 10.6.22 is affected, along with Drupal 11 releases from 11.0.0 before 11.3.22 and from 11.4.0 before 11.4.13. The fixed versions, detailed in the project's release notes , are: The team recommends blocking the installer even after updating. Sites that cannot update yet should follow the project's installer guidance , updated yesterday, which describes three options: a deny rule in the web server configuration, an .htaccess rule, or removing the file and keeping it removed with Composer scripts. Sites that use the Drupal Steward protection service are already protected from known attack vectors, according to the team, and should still update in case new vectors emerge. Drupal 11.2.x and earlier, 10.5.x and earlier, and Drupal 8 and 9 are end-of-life and get no fix. The 11.3.x branch and Drupal 10 lose security coverage altogether in December under the project's support schedule . In the week of November 8, 154,485 of the 528,430 sites reporting usage data to drupal.org, about 29 percent, were running end-of-life branches. The flaw was found by Anthropic's OSS Scanner, an automated service the AI company launched on October 8 to look for vulnerabilities in open-source projects that opt in. Findings go to maintainers without human review, each with a reproducer and, where available, a candidate patch, according to its launch announcement . Drupal's security team said on November 2 that a surge of security reports, which it attributes to AI tools, is more than it can sustain at its current funding, and that it is cutting security coverage for core minor versions from 12 months to 8 starting in 2027. This is the second critical remote code execution flaw fixed in Drupal core in two months, after the Field UI flaw patched on October 14, which also had at least one exploit path that needed no login. Discover why SHA pinning alone isn't enough and learn how to close hidden security gaps in your GitHub Actions pipelines. Learn what 6,000 real-world attacks reveal about MFA weaknesses and how to stop AI-driven phishing and account takeovers. Get the latest news, expert insights, exclusive resources, and strategies from industry leaders, all for free.",
-    "quick_summary": [
-      "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site.",
-      "Risk: credentials/infostealer risk, vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html",
-    "target": "Drupal Patches Critical Installer",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "The Hacker News"
-    ],
-    "links": [
-      {
-        "source": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html"
-      }
-    ]
-  },
-  {
-    "id": "da37345401e2bda1",
-    "date": "2026-11-19T14:17:32+00:00",
-    "source": "SecurityWeek",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Nvidia Responds to Gentlemen Ransomware Claim",
-    "summary": "Nvidia says it has found no indication that its systems were compromised after the Gentlemen ransomware group listed the company as a victim. The post Nvidia Responds to Gentlemen Ransomware Claim appeared first on SecurityWeek .",
-    "article_text": "",
-    "quick_summary": [
-      "Nvidia says it has found no indication that its systems were compromised after the Gentlemen ransomware group listed the company as a victim.",
-      "Risk: ransomware/extortion",
-      "Action: monitor indicators, backups, remote access, and related vendor exposure."
-    ],
-    "link": "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/",
-    "target": "Nvidia Responds Gentlemen Ransomware",
-    "type": "Ransomware",
-    "severity": "High",
-    "sources": [
-      "SecurityWeek"
-    ],
-    "links": [
-      {
-        "source": "SecurityWeek",
-        "url": "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/"
-      }
-    ]
-  },
-  {
-    "id": "7ab8062da9fd9621",
-    "date": "2026-11-19T14:16:58+00:00",
-    "source": "HackRead",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "How to Swap Bitcoin to Ethereum on a Decentralized Exchange",
-    "summary": "Learn how to swap Bitcoin to Ethereum using THORChain, a cross-chain DEX that converts native BTC to ETH without wrapped tokens or an exchange account.",
-    "article_text": "",
-    "quick_summary": [
-      "Learn how to swap Bitcoin to Ethereum using THORChain, a cross-chain DEX that converts native BTC to ETH without wrapped tokens or an exchange account.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange/",
-    "target": "Swap Bitcoin Ethereum Decentralized",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "HackRead"
-    ],
-    "links": [
-      {
-        "source": "HackRead",
-        "url": "https://hackread.com/swap-bitcoin-ethereum-decentralized-exchange/"
-      }
-    ]
-  },
-  {
-    "id": "ab7b9927ffbcba5d",
-    "date": "2026-11-19T14:11:32+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "Meta AI Agent Muse Reads Encrypted Messages Through Android Notifications and Mac Permissions",
-    "summary": "Meta’s AI agent Muse read Signal message text on Android phones and Macs without directly connecting to the encrypted messaging app, Reuters reported on November 18. The investigation found that Muse could use Android notifications and macOS permissions to see text already displayed on a device. The tests did not show that Muse broke Signal’s […] The post Meta AI Agent Muse Reads Encrypted Messages Through Android Notifications and Mac Permissions appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "Meta’s AI agent Muse read Signal message text on Android phones and Macs without directly connecting to the encrypted messaging app, Reuters reported on November 18.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://cybersecuritynews.com/muse-reads-encrypted-messages/",
-    "target": "Meta Agent Muse Reads",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/muse-reads-encrypted-messages/"
-      }
-    ]
-  },
-  {
-    "id": "6d0e3b88210a784a",
-    "date": "2026-11-19T14:05:35+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "BADBOX 3.0 Malware Infects Android TV Boxes to Generate 40 Billion Fraudulent Ad Requests Daily",
-    "summary": "Low-cost Android streaming boxes helped power an advertising fraud operation that generated roughly 40 billion bid requests a day at its peak. Known as BADBOX 3.0, the campaign used infected devices to play video ads outside the visible screen while making the traffic look as though it came from legitimate streaming apps. Some of the […] The post BADBOX 3.0 Malware Infects Android TV Boxes to Generate 40 Billion Fraudulent Ad Requests Daily appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "Low-cost Android streaming boxes helped power an advertising fraud operation that generated roughly 40 billion bid requests a day at its peak.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://cybersecuritynews.com/badbox-3-0-malware/",
-    "target": "BADBOX 3.0 Malware Infects",
-    "type": "Malware",
-    "severity": "High",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/badbox-3-0-malware/"
-      }
-    ]
-  },
-  {
-    "id": "09b659453cea6f1a",
-    "date": "2026-11-19T14:00:00+00:00",
-    "source": "Dark Reading",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Why Holiday Security Can't Wait for Black Friday",
-    "summary": "Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.",
-    "article_text": "",
-    "quick_summary": [
-      "Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday",
-    "target": "Holiday Cant Wait Black",
-    "type": "Phishing / Scam",
-    "severity": "Low",
-    "sources": [
-      "Dark Reading"
-    ],
-    "links": [
-      {
-        "source": "Dark Reading",
-        "url": "https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday"
-      }
-    ]
-  },
-  {
-    "id": "b5d4b83dd6136177",
-    "date": "2026-11-19T13:43:37+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "Hackers Steal US Bank, IRS and Social Security Login Credentials From Infected Computers",
-    "summary": "A Russian-speaking cybercrime operation has been stealing logins for US banks, the IRS and Social Security from infected Windows PCs. The victims were ordinary people. Many used a password manager and multi-factor authentication (MFA), and it did not help. The attackers did not break into any bank or government agency. They went after the victim’s […] The post Hackers Steal US Bank, IRS and Social Security Login Credentials From Infected Computers appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "A Russian-speaking cybercrime operation has been stealing logins for US banks, the IRS and Social Security from infected Windows PCs.",
-      "Risk: credentials/infostealer risk",
-      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
-    ],
-    "link": "https://cybersecuritynews.com/hackers-steal-us-bank/",
-    "target": "Steal Bank IRS Social",
-    "type": "General Cybersecurity",
-    "severity": "High",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/hackers-steal-us-bank/"
-      }
-    ]
-  },
-  {
-    "id": "04b110604c083e62",
-    "date": "2026-11-19T13:19:10+00:00",
-    "source": "Check Point Research",
-    "quality": "High",
-    "scope": "Research",
-    "category": "",
-    "title": "30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable",
-    "summary": "Abstract We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system processing that input, without leveraging some hard problem, this will inevitably lead to doom.” We list a variety of examples where one can see […] The post 30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable appeared first on Check Point Research .",
-    "article_text": "",
-    "quick_summary": [
-      "Abstract We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system processing that inpu",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/",
-    "target": "Years Gatekeeper Asymmetry Doom",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "Check Point Research"
-    ],
-    "links": [
-      {
-        "source": "Check Point Research",
-        "url": "https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/"
       }
     ]
   }
