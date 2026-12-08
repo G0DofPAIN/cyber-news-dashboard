@@ -1,65 +1,7 @@
 [
   {
-    "id": "3cc1385c6f00a76f",
-    "date": "2026-12-07T21:52:09.502033+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "ADVISORY vBulletin Advisory Downplayed Critical RCE Flaw, Public Exploit Reveals",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/vulnerabilities/vbulletin-advisory-downplayed-critical-rce-flaw-public-exploit-reveals",
-    "target": "ADVISORY Advisory Downplayed Critical",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/vulnerabilities/vbulletin-advisory-downplayed-critical-rce-flaw-public-exploit-reveals"
-      }
-    ]
-  },
-  {
-    "id": "7e749727103649ab",
-    "date": "2026-12-07T21:52:09.501959+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "CRITICAL LibreOffice: The PDF RCE Bug That CVSS 5.4 Risks Letting You Underestimate",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/vulnerabilities/libreoffice-the-pdf-rce-bug-that-cvss-54-risks-letting-you-underestimate",
-    "target": "CRITICAL LibreOffice",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/vulnerabilities/libreoffice-the-pdf-rce-bug-that-cvss-54-risks-letting-you-underestimate"
-      }
-    ]
-  },
-  {
     "id": "a4d0d1ddae59374b",
-    "date": "2026-12-07T21:52:09.501871+00:00",
+    "date": "2026-12-08T07:41:16.393558+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -88,7 +30,7 @@
   },
   {
     "id": "fc3e0d1ac4ad2490",
-    "date": "2026-12-07T21:52:09.501733+00:00",
+    "date": "2026-12-08T07:41:16.393481+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -117,7 +59,7 @@
   },
   {
     "id": "287cec6e623df55c",
-    "date": "2026-12-07T21:52:09.501655+00:00",
+    "date": "2026-12-08T07:41:16.393404+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -146,7 +88,7 @@
   },
   {
     "id": "3751b77fb6627448",
-    "date": "2026-12-07T21:52:09.501584+00:00",
+    "date": "2026-12-08T07:41:16.393333+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -174,23 +116,23 @@
     ]
   },
   {
-    "id": "5a89fbec578d6d7a",
-    "date": "2026-12-07T21:52:09.501507+00:00",
+    "id": "7dfb43ae8b22b415",
+    "date": "2026-12-08T07:41:16.393251+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
     "category": "",
-    "title": "Azalea Agent: Commercial RAT Deployed in Spear-Phishing Campaign Against Ukrainian Government malware",
+    "title": "EXPLOIT Octopus Deploy AD Login SSRF Exposes CI/CD Server Credentials",
     "summary": "Discovered from DeafNews page. Open full article for more details.",
     "article_text": "",
     "quick_summary": [
       "Open full article for more details.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk",
+      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
     ],
-    "link": "https://deafnews.it/en/news/malware/azalea-agent-commercial-rat-deployed-in-spear-phishing-campaign-against-ukrainian-government",
-    "target": "Azalea Agent",
-    "type": "Malware",
+    "link": "https://deafnews.it/en/news/cybersecurity/octopus-deploy-ad-login-ssrf-exposes-cicd-server-credentials",
+    "target": "EXPLOIT Octopus Deploy Login",
+    "type": "Vulnerability",
     "severity": "High",
     "sources": [
       "DeafNews"
@@ -198,42 +140,42 @@
     "links": [
       {
         "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/malware/azalea-agent-commercial-rat-deployed-in-spear-phishing-campaign-against-ukrainian-government"
+        "url": "https://deafnews.it/en/news/cybersecurity/octopus-deploy-ad-login-ssrf-exposes-cicd-server-credentials"
       }
     ]
   },
   {
-    "id": "b8284e76644ac2f5",
-    "date": "2026-12-07T21:52:09.501425+00:00",
+    "id": "6a177ba260899ee6",
+    "date": "2026-12-08T07:41:16.393177+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
     "category": "",
-    "title": "CVE-2026-124286: Erlang/OTP TLS Client Bypassed Certificate Verification for 12 Years CYBERSEC CVE",
+    "title": "CRITICAL Dify Sandbox RCE: Hard-Coded Credentials Fuel Exploit Chain",
     "summary": "Discovered from DeafNews page. Open full article for more details.",
     "article_text": "",
     "quick_summary": [
       "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk",
       "Action: check affected products, patch status, and exposed services."
     ],
-    "link": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years",
-    "target": "CVE-2026-124286",
+    "link": "https://deafnews.it/en/news/vulnerabilities/dify-sandbox-rce-hard-coded-credentials-fuel-exploit-chain",
+    "target": "CRITICAL Dify Sandbox RCE",
     "type": "Vulnerability",
-    "severity": "Medium",
+    "severity": "Critical",
     "sources": [
       "DeafNews"
     ],
     "links": [
       {
         "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years"
+        "url": "https://deafnews.it/en/news/vulnerabilities/dify-sandbox-rce-hard-coded-credentials-fuel-exploit-chain"
       }
     ]
   },
   {
     "id": "7281c0551d9193d6",
-    "date": "2026-12-07T21:52:09.501338+00:00",
+    "date": "2026-12-08T07:41:16.393090+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -262,7 +204,7 @@
   },
   {
     "id": "67bcf579a291e56e",
-    "date": "2026-12-07T21:52:09.501242+00:00",
+    "date": "2026-12-08T07:41:16.392990+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -291,7 +233,7 @@
   },
   {
     "id": "a22c154794830816",
-    "date": "2026-12-07T21:52:09.501165+00:00",
+    "date": "2026-12-08T07:41:16.392905+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -320,7 +262,7 @@
   },
   {
     "id": "01d3a11e3ee1b301",
-    "date": "2026-12-07T21:52:09.501076+00:00",
+    "date": "2026-12-08T07:41:16.392802+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -349,7 +291,7 @@
   },
   {
     "id": "6dddd74c5fc0b5cb",
-    "date": "2026-12-07T21:52:09.500991+00:00",
+    "date": "2026-12-08T07:41:16.392724+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -377,8 +319,37 @@
     ]
   },
   {
+    "id": "c2b346bf29ee7f75",
+    "date": "2026-12-08T07:41:16.392548+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "Millions of WordPress Sites at Risk: Flaw in Most Popular Caching Plugin CYBERSEC CRITICAL",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://deafnews.it/en/news/cybersecurity/millions-of-wordpress-sites-at-risk-flaw-in-most-popular-caching-plugin",
+    "target": "Millions WordPress Sites Risk",
+    "type": "General Cybersecurity",
+    "severity": "Critical",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/cybersecurity/millions-of-wordpress-sites-at-risk-flaw-in-most-popular-caching-plugin"
+      }
+    ]
+  },
+  {
     "id": "2b5b11450a26a755",
-    "date": "2026-12-07T21:52:09.500200+00:00",
+    "date": "2026-12-08T07:41:16.391969+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
@@ -407,12 +378,12 @@
   },
   {
     "id": "3ddb3eaee7aec34c",
-    "date": "2026-12-07T21:52:09.499979+00:00",
+    "date": "2026-12-08T07:41:16.391533+00:00",
     "source": "DeafNews",
     "quality": "Medium",
     "scope": "Research",
     "category": "",
-    "title": "// 1 ZERO-DAY · 1 CVE · 1 EXPLOIT IN THE LAST 24H →",
+    "title": "// 1 ZERO-DAY · 3 CVE · 3 EXPLOIT IN THE LAST 24H →",
     "summary": "Discovered from DeafNews page. Open full article for more details.",
     "article_text": "",
     "quick_summary": [
@@ -436,7 +407,7 @@
   },
   {
     "id": "ca38b8d55454a4ea",
-    "date": "2026-12-07T21:52:08.593240+00:00",
+    "date": "2026-12-08T07:41:15.357045+00:00",
     "source": "InfoStealers Weekly Reports",
     "quality": "High",
     "scope": "Weekly",
@@ -577,7 +548,7 @@
   },
   {
     "id": "eb35c620a8e71c9d",
-    "date": "2026-12-07T21:52:08.417231+00:00",
+    "date": "2026-12-08T07:41:14.508448+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -606,7 +577,7 @@
   },
   {
     "id": "532d0d5c71b457a5",
-    "date": "2026-12-07T21:52:08.417144+00:00",
+    "date": "2026-12-08T07:41:14.508358+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -635,7 +606,7 @@
   },
   {
     "id": "82c8e68ba59d3d1b",
-    "date": "2026-12-07T21:52:08.417056+00:00",
+    "date": "2026-12-08T07:41:14.508267+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -664,7 +635,7 @@
   },
   {
     "id": "553bc2222468cad2",
-    "date": "2026-12-07T21:52:08.416969+00:00",
+    "date": "2026-12-08T07:41:14.508177+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -693,7 +664,7 @@
   },
   {
     "id": "21e5c9c667e6b7f5",
-    "date": "2026-12-07T21:52:08.416884+00:00",
+    "date": "2026-12-08T07:41:14.508089+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -722,7 +693,7 @@
   },
   {
     "id": "26b860ce4faafa2b",
-    "date": "2026-12-07T21:52:08.416739+00:00",
+    "date": "2026-12-08T07:41:14.507950+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -751,7 +722,7 @@
   },
   {
     "id": "3bb68829658965e7",
-    "date": "2026-12-07T21:52:08.416650+00:00",
+    "date": "2026-12-08T07:41:14.507839+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -780,7 +751,7 @@
   },
   {
     "id": "968013d0c23af379",
-    "date": "2026-12-07T21:52:08.416561+00:00",
+    "date": "2026-12-08T07:41:14.507745+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -809,7 +780,7 @@
   },
   {
     "id": "f8743bc3f38fe8c6",
-    "date": "2026-12-07T21:52:08.416469+00:00",
+    "date": "2026-12-08T07:41:14.507647+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -842,7 +813,7 @@
   },
   {
     "id": "e7cda4f47d680ca2",
-    "date": "2026-12-07T21:52:08.416183+00:00",
+    "date": "2026-12-08T07:41:14.507351+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -871,7 +842,7 @@
   },
   {
     "id": "ea58ea87a4eb33b1",
-    "date": "2026-12-07T21:52:08.416082+00:00",
+    "date": "2026-12-08T07:41:14.507243+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -900,7 +871,7 @@
   },
   {
     "id": "53b96c881162f7e6",
-    "date": "2026-12-07T21:52:08.415962+00:00",
+    "date": "2026-12-08T07:41:14.507112+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -929,7 +900,7 @@
   },
   {
     "id": "fbdb3b7b4342b396",
-    "date": "2026-12-07T21:52:08.415872+00:00",
+    "date": "2026-12-08T07:41:14.507014+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -958,7 +929,7 @@
   },
   {
     "id": "a9aa6e6e0baa6e54",
-    "date": "2026-12-07T21:52:08.415783+00:00",
+    "date": "2026-12-08T07:41:14.506916+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -987,7 +958,7 @@
   },
   {
     "id": "717dadae5be026fd",
-    "date": "2026-12-07T21:52:08.415680+00:00",
+    "date": "2026-12-08T07:41:14.506805+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1016,7 +987,7 @@
   },
   {
     "id": "9bd48e0f31a4e45f",
-    "date": "2026-12-07T21:52:08.415596+00:00",
+    "date": "2026-12-08T07:41:14.506713+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1045,7 +1016,7 @@
   },
   {
     "id": "70b2058ef5fe0b35",
-    "date": "2026-12-07T21:52:08.415513+00:00",
+    "date": "2026-12-08T07:41:14.506625+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1074,7 +1045,7 @@
   },
   {
     "id": "8463bcbf71e3e226",
-    "date": "2026-12-07T21:52:08.415422+00:00",
+    "date": "2026-12-08T07:41:14.506529+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1103,7 +1074,7 @@
   },
   {
     "id": "844b142170639cac",
-    "date": "2026-12-07T21:52:08.415330+00:00",
+    "date": "2026-12-08T07:41:14.506433+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1132,7 +1103,7 @@
   },
   {
     "id": "d89602dc3a1cdaf0",
-    "date": "2026-12-07T21:52:08.415241+00:00",
+    "date": "2026-12-08T07:41:14.506337+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1161,7 +1132,7 @@
   },
   {
     "id": "aa89a094d0ca93c1",
-    "date": "2026-12-07T21:52:08.415155+00:00",
+    "date": "2026-12-08T07:41:14.506245+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1190,7 +1161,7 @@
   },
   {
     "id": "e5e5b88574f93e2e",
-    "date": "2026-12-07T21:52:08.415057+00:00",
+    "date": "2026-12-08T07:41:14.506141+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1219,7 +1190,7 @@
   },
   {
     "id": "c12daa39853bca42",
-    "date": "2026-12-07T21:52:08.414931+00:00",
+    "date": "2026-12-08T07:41:14.506005+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1248,7 +1219,7 @@
   },
   {
     "id": "e904881fe150a42b",
-    "date": "2026-12-07T21:52:08.414772+00:00",
+    "date": "2026-12-08T07:41:14.505825+00:00",
     "source": "Hudson Rock Blog",
     "quality": "High",
     "scope": "Research",
@@ -1277,7 +1248,7 @@
   },
   {
     "id": "da1f44ab3e7f302c",
-    "date": "2026-12-07T21:52:08.232793+00:00",
+    "date": "2026-12-08T07:41:13.952937+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1306,7 +1277,7 @@
   },
   {
     "id": "9451f5fe52ca7f8e",
-    "date": "2026-12-07T21:52:08.232678+00:00",
+    "date": "2026-12-08T07:41:13.952834+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1335,7 +1306,7 @@
   },
   {
     "id": "2019efe145d14de8",
-    "date": "2026-12-07T21:52:08.232586+00:00",
+    "date": "2026-12-08T07:41:13.952739+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1364,7 +1335,7 @@
   },
   {
     "id": "e8d5f0047181f3dc",
-    "date": "2026-12-07T21:52:08.232492+00:00",
+    "date": "2026-12-08T07:41:13.952642+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1393,7 +1364,7 @@
   },
   {
     "id": "d16503c0686e870e",
-    "date": "2026-12-07T21:52:08.232345+00:00",
+    "date": "2026-12-08T07:41:13.952490+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1422,7 +1393,7 @@
   },
   {
     "id": "6d0727b4b0ae92fb",
-    "date": "2026-12-07T21:52:08.232247+00:00",
+    "date": "2026-12-08T07:41:13.952387+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1451,7 +1422,7 @@
   },
   {
     "id": "1a7b1924f91b9303",
-    "date": "2026-12-07T21:52:08.232150+00:00",
+    "date": "2026-12-08T07:41:13.952285+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1480,7 +1451,7 @@
   },
   {
     "id": "b7a10700c9a3446c",
-    "date": "2026-12-07T21:52:08.232058+00:00",
+    "date": "2026-12-08T07:41:13.952188+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1513,7 +1484,7 @@
   },
   {
     "id": "014a2de137c71449",
-    "date": "2026-12-07T21:52:08.231959+00:00",
+    "date": "2026-12-08T07:41:13.952084+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1546,7 +1517,7 @@
   },
   {
     "id": "56d258cc58492d86",
-    "date": "2026-12-07T21:52:08.231857+00:00",
+    "date": "2026-12-08T07:41:13.951974+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1575,7 +1546,7 @@
   },
   {
     "id": "be534cb5b303de53",
-    "date": "2026-12-07T21:52:08.231632+00:00",
+    "date": "2026-12-08T07:41:13.951722+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1604,7 +1575,7 @@
   },
   {
     "id": "69f269e0e2ba1b09",
-    "date": "2026-12-07T21:52:08.231435+00:00",
+    "date": "2026-12-08T07:41:13.951522+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1633,7 +1604,7 @@
   },
   {
     "id": "5f1f6655634fa44e",
-    "date": "2026-12-07T21:52:08.231334+00:00",
+    "date": "2026-12-08T07:41:13.951415+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1651,8 +1622,7 @@
     "type": "Data Leak / Breach",
     "severity": "Critical",
     "sources": [
-      "CyberNews Security",
-      "BleepingComputer"
+      "CyberNews Security"
     ],
     "links": [
       {
@@ -1667,7 +1637,7 @@
   },
   {
     "id": "b0634f26d06fc0b9",
-    "date": "2026-12-07T21:52:08.231239+00:00",
+    "date": "2026-12-08T07:41:13.951317+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1696,12 +1666,12 @@
   },
   {
     "id": "a03a314df75723dd",
-    "date": "2026-12-07T21:52:08.231137+00:00",
+    "date": "2026-12-08T07:41:13.951215+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
     "category": "",
-    "title": "Security TeamViewer hit by worst-case vulnerability: hackers can remotely take control of computers Dec 7, 2026 1 min read",
+    "title": "Security TeamViewer hit by worst-case vulnerability: hackers can remotely take control of computers Dec 8, 2026 1 min read",
     "summary": "Discovered from CyberNews Security page. Open full article for more details.",
     "article_text": "",
     "quick_summary": [
@@ -1725,7 +1695,7 @@
   },
   {
     "id": "ef71d982c56dadc4",
-    "date": "2026-12-07T21:52:08.230936+00:00",
+    "date": "2026-12-08T07:41:13.951009+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1754,7 +1724,7 @@
   },
   {
     "id": "11c2a7b33dbb35ea",
-    "date": "2026-12-07T21:52:08.230326+00:00",
+    "date": "2026-12-08T07:41:13.950395+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1787,7 +1757,7 @@
   },
   {
     "id": "2be4493d75397621",
-    "date": "2026-12-07T21:52:08.230069+00:00",
+    "date": "2026-12-08T07:41:13.950141+00:00",
     "source": "CyberNews Security",
     "quality": "Medium",
     "scope": "General",
@@ -1811,6 +1781,825 @@
       {
         "source": "CyberNews Security",
         "url": "https://cybernews.com/personal-data-leak-check/"
+      }
+    ]
+  },
+  {
+    "id": "d3f8098c5b3d6a71",
+    "date": "2026-12-08T07:36:09+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+    "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+    "article_text": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" The company is investigating the cyberattack with help from an external incident response firm and said Cobalt Strike download packages and customer data were not affected. Fortra has also disabled external-facing services for Cobalt Strike, Brand Protection, Suspicious Email Analysis (SEA), and Cloud Email Protection (CEP) after detecting the breach. \"The Cobalt Strike download server was taken offline on November 30, 2026 at 15:38 UTC. Fortra recently identified an AI-driven cybersecurity event. At this time, there is no evidence of customer information being compromised,\" it said . \"Fortra has engaged an external incident response firm to support the ongoing investigation and is taking proactive measures out of an abundance of caution.\" After revoking all Cobalt Strike licenses and taking down the download server, the company is working to release Cobalt Strike 4.13.1 (which rejects version 4.13 licenses) and to issue new licenses to all customers by the end of the week. \"The Cobalt Strike team is working on re-instating the Cobalt Strike download service as soon as possible. Please migrate towards 4.13.1 at your earliest convenience,\" it added. \"If you are running an engagement with 4.13, your installation will keep working until your 4.13 license expires.\" A Fortra spokesperson was not immediately available for comment when BleepingComputer reached out for more details on the incident, including when it was first detected, how attackers used AI, how they gained access to Fortra's systems, and whether they stole data. Fortra's disclosure comes one week after CISA warned that attackers are using agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to automate cyberattacks targeting private sector and federal agencies' networks. The FBI also said in a November FLASH advisory that attackers have been using ARTEX in cyberattacks against organizations worldwide. Over the weekend, the FBI reissued its November warning and urged network defenders to automate incident response processes to match the speed of AI-powered attacks. The United Kingdom National Cyber Security Center (NCSC-UK) , the Canadian Center for Cyber Security (Cyber Center) , the Google Threat Intelligence Group , and Microsoft have also published reports and advisories on a surge in AI-enabled cyberattacks in recent months. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Port of Rotterdam Authority discloses data breach after cyberattack Insurance provider Pacific Blue Cross investigates cyberattack Energy giant ENGIE discloses data breach affecting customers Retail giant Ahold Delhaize takes systems offline after cyberattack UK Housing Ombudsman Service investigates 'security incident' GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Overdue a password health-check? Audit your Active Directory for free Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Read our posting guidelinese to learn what content is prohibited.",
+    "quick_summary": [
+      "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...] Fortra has taken the Cobalt Strike download server offline and ",
+      "Risk: credentials/infostealer risk, ISNET vendor relevance",
+      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "target": "Fortra Cobalt Strike",
+    "type": "Data Leak / Breach",
+    "severity": "High",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+      }
+    ]
+  },
+  {
+    "id": "4c1493dfb8ef99af",
+    "date": "2026-12-08T06:58:35+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "10 Leading Microsoft Defender XDR Alternatives for 2027",
+    "summary": "Microsoft Defender XDR is a formidable platform, and for organizations deep in the Microsoft 365 E5 ecosystem it is often the rational choice. But plenty of security teams in 2027 are looking elsewhere because they run heterogeneous, non-Microsoft environments, want autonomous response or deeper third-party correlation, prefer a vendor whose sole focus is security, or […] The post 10 Leading Microsoft Defender XDR Alternatives for 2027 appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Microsoft Defender XDR is a formidable platform, and for organizations deep in the Microsoft 365 E5 ecosystem it is often the rational choice.",
+      "Risk: ISNET vendor relevance",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/",
+    "target": "Leading Microsoft Defender XDR",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/10-leading-microsoft-defender-xdr-alternatives-for-2027/"
+      }
+    ]
+  },
+  {
+    "id": "f38ab93c6c1a15d6",
+    "date": "2026-12-08T06:56:07+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "10 Leading XDR Platforms for Financial Services in 2027",
+    "summary": "Financial institutions sit at the intersection of the highest-value targets and the heaviest regulatory scrutiny, and extended detection and response has become the backbone of how they defend themselves. In 2027, a bank, insurer, or fintech must correlate threats across endpoints, identity, cloud, and network while satisfying operational-resilience rules like the EU’s DORA, retaining forensic […] The post 10 Leading XDR Platforms for Financial Services in 2027 appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Financial institutions sit at the intersection of the highest-value targets and the heaviest regulatory scrutiny, and extended detection and response has become the backbone of how they defend themselves.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/",
+    "target": "Leading XDR Platforms Financial",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-financial-services-in-2027/"
+      }
+    ]
+  },
+  {
+    "id": "c847118ddc116cd8",
+    "date": "2026-12-08T06:53:42+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "10 Leading XDR Platforms for Healthcare in 2027",
+    "summary": "Healthcare organizations face a detection-and-response challenge unlike any other sector: they must correlate threats across traditional endpoints, electronic health record systems, and a vast fleet of connected medical devices all while ensuring that response actions never disrupt patient care. Extended detection and response (XDR) is the discipline that ties those signals together, and in 2027, […] The post 10 Leading XDR Platforms for Healthcare in 2027 appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Healthcare organizations face a detection-and-response challenge unlike any other sector: they must correlate threats across traditional endpoints, electronic health record systems, and a vast fleet of connected medical ",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/",
+    "target": "Leading XDR Platforms Healthcare",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/10-leading-xdr-platforms-for-healthcare-in-2027/"
+      }
+    ]
+  },
+  {
+    "id": "4d99c7e0b36f7f0d",
+    "date": "2026-12-08T06:51:00+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "XDR Platforms for Startups: 10 Leading Options in 2027",
+    "summary": "Extended detection and response has become the organizing principle of the enterprise security operations center. By 2027, the question for most large organizations is no longer whether to adopt XDR, but which platform to build their detection strategy around because the choice shapes how endpoint, identity, cloud, email, and network signals are collected, correlated, and […] The post XDR Platforms for Enterprises: 10 Leading Options in 2027 appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "For a startup, extended detection and response sounds like an enterprise luxury until an investor’s due diligence or an enterprise customer’s security questionnaire asks how you detect and respond to threats across your ",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/",
+    "target": "XDR Platforms Startups",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/xdr-platforms-for-startups-10-leading-options-in-2027/"
+      },
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/xdr-platforms-for-enterprises-10-leading-options-in-2027/"
+      }
+    ]
+  },
+  {
+    "id": "12c9a2c3c20fce59",
+    "date": "2026-12-08T06:47:24+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "Microsoft Warns Windows PCs Could Lose Security Updates in 2027 Due to Expiring Certificates",
+    "summary": "Microsoft has warned that some Windows PCs and servers will stop receiving security patches and other updates in 2027 unless they install replacement certificates. The certificates that help devices verify they are connecting to genuine Windows Update servers expire on May 17, 2027, and June 19, 2027. Microsoft is delivering the replacements through monthly updates, […] The post Microsoft Warns Windows PCs Could Lose Security Updates in 2027 Due to Expiring Certificates appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Microsoft has warned that some Windows PCs and servers will stop receiving security patches and other updates in 2027 unless they install replacement certificates.",
+      "Risk: ISNET vendor relevance",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/",
+    "target": "Microsoft Windows PCs Could",
+    "type": "Vulnerability",
+    "severity": "Medium",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/windows-pcs-lose-security-updates-in-2027/"
+      }
+    ]
+  },
+  {
+    "id": "390aa3ec9d658f8f",
+    "date": "2026-12-08T06:33:06+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials",
+    "summary": "An unidentified threat actor breached Apereo Central Authentication Service (CAS) deployments at three companies between October 4 and 9, 2026, stealing credentials and other secrets used to verify logins. CrowdStrike assessed that the operator almost certainly used an AI agent guided by a human. At one insurer, the intruder reached a database containing roughly 9,000 […] The post Hackers Use AI Agents to Breach Apereo CAS Servers and Steal Login Credentials appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "An unidentified threat actor breached Apereo Central Authentication Service (CAS) deployments at three companies between October 4 and 9, 2026, stealing credentials and other secrets used to verify logins.",
+      "Risk: credentials/infostealer risk",
+      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
+    ],
+    "link": "https://cybersecuritynews.com/breach-apereo-cas-servers/",
+    "target": "Agents Breach Apereo CAS",
+    "type": "Data Leak / Breach",
+    "severity": "High",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/breach-apereo-cas-servers/"
+      }
+    ]
+  },
+  {
+    "id": "9b032191e02187e7",
+    "date": "2026-12-08T04:49:50+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks",
+    "summary": "Nearly 212,000 Microsoft Exchange webmail sites are reachable from the internet, as Microsoft confirmed active attacks exploiting a critical zero-day in Outlook on the web. The vulnerability, tracked as CVE-2026-145693, can let attackers read or send email through a victim’s browser session. Microsoft disclosed the issue on December 6, 2026, and issued emergency guidance, but […] The post 212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Nearly 212,000 Microsoft Exchange webmail sites are reachable from the internet, as Microsoft confirmed active attacks exploiting a critical zero-day in Outlook on the web.",
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk, ISNET vendor relevance",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/",
+    "target": "212000 Microsoft Exchange Webmail",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/microsoft-exchange-zero-day-exploited/"
+      }
+    ]
+  },
+  {
+    "id": "1fabf20ceb57b8b9",
+    "date": "2026-12-08T02:37:24+00:00",
+    "source": "Cyber Security News",
+    "quality": "Medium",
+    "scope": "General",
+    "category": "",
+    "title": "Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom",
+    "summary": "Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero. The group posted its claim on December 6, 2026, and set a 20-day countdown, threatening to publish the files around December 26. Nestlé has not confirmed that data was […] The post Nestlé Investigates Possible Cyberattack After Hackers Demand $80 Million in Ransom appeared first on Cyber Security News .",
+    "article_text": "",
+    "quick_summary": [
+      "Nestlé is investigating a possible cybersecurity incident after the Emperador ransomware group claimed it stole internal company data and demanded $80 million in Bitcoin or Monero.",
+      "Risk: ransomware/extortion",
+      "Action: monitor indicators, backups, remote access, and related vendor exposure."
+    ],
+    "link": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/",
+    "target": "Nestl Investigates Possible Cyberattack",
+    "type": "Ransomware",
+    "severity": "Critical",
+    "sources": [
+      "Cyber Security News"
+    ],
+    "links": [
+      {
+        "source": "Cyber Security News",
+        "url": "https://cybersecuritynews.com/nestle-faces-80-million-ransom-demand/"
+      }
+    ]
+  },
+  {
+    "id": "f145f0eeb6a3b63f",
+    "date": "2026-12-08T02:00:03+00:00",
+    "source": "SANS ISC",
+    "quality": "High",
+    "scope": "Research",
+    "category": "",
+    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+    "summary": "",
+    "article_text": "",
+    "quick_summary": [
+      "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://isc.sans.edu/diary/rss/33586",
+    "target": "ISC Stormcast Tuesday December",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "SANS ISC"
+    ],
+    "links": [
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33586"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33580"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33574"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33572"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33566"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33560"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33552"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33558"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33554"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33548"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33538"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33536"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33528"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33524"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33520"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33516"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33512"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33510"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33504"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33500"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33494"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33490"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33486"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33484"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33480"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33472"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33468"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33464"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33462"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33456"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33438"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33436"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33432"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33428"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33424"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33418"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33416"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33412"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33408"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33404"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33402"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33398"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33390"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33386"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33384"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33378"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33374"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33370"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33364"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33356"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33354"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33350"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33342"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33346"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33362"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33338"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33334"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33330"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33328"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33322"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33316"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33310"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33308"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33304"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33302"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33446"
+      },
+      {
+        "source": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33448"
+      }
+    ]
+  },
+  {
+    "id": "dbbf98bef67c7476",
+    "date": "2026-12-08T01:25:53+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+    "article_text": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. AARP is a U.S. nonprofit, nonpartisan organization that advocates for the interests of Americans aged 50 and older, offering its members benefits, discounts, educational resources, and support on issues such as healthcare, retirement, and financial security. For the past few days, AARP's website has had issues, preventing members from logging into their accounts. Earlier today, a banner on AARP's website attributed the disruption to technical issues impacting certain website features. However, AARP has since updated the notice and published a FAQ confirming that it deliberately took systems offline as a precautionary measure. \"Like many organizations, AARP is adapting to rapid changes in AI. As a precautionary measure, we have taken some systems offline while we strengthen our safeguards,\" AARP said. The disruption has impacted access to member accounts, AARP Rewards, online membership renewals, and registration for some events. AARP says memberships remain active and that members will not lose their accumulated rewards points. However, the organization has not provided a timeline for restoring affected services. The AARP is also warning members to be cautious of scammers impersonating AARP during the disruption, advising them not to disclose personal or financial information or make payments to restore account access or benefits. AARP has not disclosed what specific security concerns prompted the shutdown or whether the disruption is in response to a cyberattack. BleepingComputer contacted AARP earlier today to ask about the nature of the disruption and whether any member data was stolen. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Anthropic, OpenAI confirm flaws in cryptography securing the internet Anthropic cryptography disclosure draws backlash after RSA panic AI agents can cut security corners—and you wouldn’t even notice GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Overdue a password health-check? Audit your Active Directory for free Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Read our posting guidelinese to learn what content is prohibited.",
+    "quick_summary": [
+      "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services.",
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "target": "AARP AI-related",
+    "type": "Data Leak / Breach",
+    "severity": "Critical",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+      }
+    ]
+  },
+  {
+    "id": "f719f27fb6cbe48f",
+    "date": "2026-12-07T23:00:42+00:00",
+    "source": "Palo Alto Unit 42",
+    "quality": "High",
+    "scope": "Research",
+    "category": "",
+    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+    "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+    "article_text": "",
+    "quick_summary": [
+      "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+    "target": "Palo Alto Networks Research",
+    "type": "General Cybersecurity",
+    "severity": "Low",
+    "sources": [
+      "Palo Alto Unit 42"
+    ],
+    "links": [
+      {
+        "source": "Palo Alto Unit 42",
+        "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+      }
+    ]
+  },
+  {
+    "id": "d92ad1ffbe097f37",
+    "date": "2026-12-07T22:53:21+00:00",
+    "source": "Dark Reading",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+    "article_text": "",
+    "quick_summary": [
+      "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+      "Risk: vulnerability/exploitation risk, ISNET vendor relevance",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+    "target": "CISA Adds Critical Azure",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "Dark Reading"
+    ],
+    "links": [
+      {
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+      }
+    ]
+  },
+  {
+    "id": "72969efe03a166e6",
+    "date": "2026-12-07T22:32:02+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "article_text": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. The campaign uses malicious GitHub repositories with artificially inflated star counts to promote fraudulent software download sites hosted on GitHub Pages, tricking visitors into executing malicious PowerShell commands. The campaign was discovered by MAT Armel, who operates Upstar , a website that tracks fast-rising GitHub repositories. Armel began investigating after some of the malicious repositories appeared in the site's rankings. In a report detailing his findings , Armel explained that the threat actors created 214 GitHub accounts in just 39 minutes on November 22. Two days later, the accounts published 215 repositories impersonating Windows applications, containing no actual software code. Instead, the repositories contained README files directing visitors to fraudulent download sites hosted on GitHub Pages. While GitHub took down 213 of the repositories within four days, the researcher reported the remaining two to GitHub, which confirmed the violations on December 1. However, the campaign remains active, with the researcher telling BleepingComputer that another 270 GitHub accounts were created across two batches on November 27 and November 28, with 267 of their repositories still online at the time of the researcher's findings. The repositories impersonate a wide range of popular software, including ChatGPT, Zoom, WhatsApp Business, Adobe Premiere Pro, AutoCAD, GitHub Desktop, Docker Desktop, VMware Workstation, and the Epic Games Launcher. The campaign also impersonates numerous security products, including Bitdefender, Avast, Kaspersky, Proton VPN, Bitwarden, and LastPass. BleepingComputer examined two malicious repositories impersonating ASUS Armoury Crate and OpenVPN Connect, both of which had accumulated over 300 stars despite having no forks or watchers. The repositories link to fake software download pages that claim the software is from a trusted publisher and has been verified by GitHub. However, when visitors click the Download button, they are not taken to an installer. Instead, they are brought to a GitHub Pages site at github.io. This new page contains the ClickFix attack, instructing visitors to open the Windows Run dialog or PowerShell and run a command copied from the website. This social engineering technique, known as ClickFix, has become a popular way to distribute malware by tricking users into running malicious commands on their own devices. In both attacks BleepingComputer reported, ClickFix prompted users to run a PowerShell command that downloaded and executed a script hosted on file-installer[.]cc . Armel also reports that the campaign has used the windows-installer[.]pr o domain in some of the attacks. BleepingComputer analyzed the attack and found that the threat actors use HTTP user agent filtering to hide the malicious PowerShell script from researchers and those visiting the URL in a web browser. When accessing the URL using a Chrome User Agent, the server returned a harmless PowerShell script that pretends to be a \"Windows component check\" and displays a message stating that no issues were found. However, when using a Windows PowerShell user agent, the server returned a malicious script [ VirusTotal ] that downloads a Base64-encoded Windows executable, decodes it, and saves it as cmmd.exe [ VirusTotal ] before launching the malware. If the script is running with administrative privileges, it also attempts to turn off Windows SmartScreen protections and configure Microsoft Defender to exclude the entire C: drive from antivirus scans. The PowerShell script also captures a screenshot of the victim's desktop and uploads it to the attackers' server at file-installer[.]cc before displaying a fake diagnostic scan. Finally, the script attempts to remove traces of the attack by clearing the Windows clipboard and PowerShell command history. The downloaded executable, which is named \"Nexxus System Utilities\" in the file properties, is detected as information-stealing malware by VirusTotal. BleepingComputer found that the malware communicates with a command-and-control server hosting a Russian-language panel named \"Nox.\" In October, VirusTotal researchers reported on an infostealer called NOX Stealer , later rebranded as BOMBAY Stealer. However, BleepingComputer has not been able to confirm whether the malware distr",
+    "quick_summary": [
+      "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.",
+      "Risk: credentials/infostealer risk, ISNET vendor relevance",
+      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "target": "GitHub Windows",
+    "type": "Malware",
+    "severity": "High",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+      }
+    ]
+  },
+  {
+    "id": "e0c5cb4361563f30",
+    "date": "2026-12-07T22:15:18+00:00",
+    "source": "BleepingComputer",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+    "article_text": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. In a notice published yesterday, the company said that the attackers leveraged the flaws to breach containers in the Gwangju region. The first intrusion attempt was recorded on November 29, although the company is still investigating the exact time of the breach. NHN Cloud is a major cloud service provider in South Korea, with more than 7,200 domestic and international customers, including the Bank of Korea, Coupang, HYBE, and several government organizations. “We are informing you that a security breach has been confirmed in a cloud service operated by our company, resulting from unauthorized access by an external party and the installation of malware,” NHN Cloud said . “We have taken emergency security measures to prevent further damage and have completed reporting the incident to the Korea Internet & Security Agency (KISA) in accordance with applicable laws and regulations. We are also issuing separate data leak notifications to affected customers.” The company reports it identified traces of external communications involving some customer instances on the compromised hypervisor, but has not confirmed any personal information exfiltration so far. In response to the incident, the company blocked the attacker’s IP addresses, disabled the compromised management tool’s API, isolated nodes used in the attack, and revoked privileges believed to have been leaked. Customers are advised to check for communications with the IP addresses 84.32.70[.]155 and 66.165.226[.]43 to determine the impact on their environments. Another notification confirmed that NHN Cloud completed additional emergency infrastructure stabilization work and restored API access across all cloud regions earlier today, at 09:00 (UTC+9). The company announced on December 4, that its Pyeongchon (KR2) region was being targeted by a distributed denial-of-service (DDoS) attack . The attack caused intermittent disruptions to cloud console access, API operations, and some API calls to the Notification service. On September 30, five vulnerabilities ( CVE-2026-47503 , CVE-2026-47496 , CVE-2026-47597 , CVE-2026-47591 , and CVE-2026-47501 ), all with a high severity score were disclosed in NVIDIA GPU Display Driver for Linux and Windows. For most of them, successful exploitation could lead to code execution and privilege escalation. However, the vulnerabilities leveraged in the attack against NHN Cloud remain unknown at this time. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Radware discloses breach exposing customer cloud access keys Cursor confirms security breach led to malicious Claude Code extension Barracuda links cloud breach to ARTEX AI-powered cyberattack Hackers compromise 4,800 GitHub accounts to steal cloud credentials GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Overdue a password health-check? Audit your Active Directory for free Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Read our posting guidelinese to learn what content is prohibited.",
+    "quick_summary": [
+      "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+      "Risk: credentials/infostealer risk, vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "target": "NVIDIA NHN Cloud",
+    "type": "Data Leak / Breach",
+    "severity": "High",
+    "sources": [
+      "BleepingComputer"
+    ],
+    "links": [
+      {
+        "source": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+      }
+    ]
+  },
+  {
+    "id": "3cc1385c6f00a76f",
+    "date": "2026-12-07T21:52:09.502033+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "ADVISORY vBulletin Advisory Downplayed Critical RCE Flaw, Public Exploit Reveals",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://deafnews.it/en/news/vulnerabilities/vbulletin-advisory-downplayed-critical-rce-flaw-public-exploit-reveals",
+    "target": "ADVISORY Advisory Downplayed Critical",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/vulnerabilities/vbulletin-advisory-downplayed-critical-rce-flaw-public-exploit-reveals"
+      }
+    ]
+  },
+  {
+    "id": "7e749727103649ab",
+    "date": "2026-12-07T21:52:09.501959+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "CRITICAL LibreOffice: The PDF RCE Bug That CVSS 5.4 Risks Letting You Underestimate",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://deafnews.it/en/news/vulnerabilities/libreoffice-the-pdf-rce-bug-that-cvss-54-risks-letting-you-underestimate",
+    "target": "CRITICAL LibreOffice",
+    "type": "Vulnerability",
+    "severity": "Critical",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/vulnerabilities/libreoffice-the-pdf-rce-bug-that-cvss-54-risks-letting-you-underestimate"
+      }
+    ]
+  },
+  {
+    "id": "5a89fbec578d6d7a",
+    "date": "2026-12-07T21:52:09.501507+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "Azalea Agent: Commercial RAT Deployed in Spear-Phishing Campaign Against Ukrainian Government malware",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: general cybersecurity update",
+      "Action: read full article if the vendor/customer/environment is relevant."
+    ],
+    "link": "https://deafnews.it/en/news/malware/azalea-agent-commercial-rat-deployed-in-spear-phishing-campaign-against-ukrainian-government",
+    "target": "Azalea Agent",
+    "type": "Malware",
+    "severity": "High",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/malware/azalea-agent-commercial-rat-deployed-in-spear-phishing-campaign-against-ukrainian-government"
+      }
+    ]
+  },
+  {
+    "id": "b8284e76644ac2f5",
+    "date": "2026-12-07T21:52:09.501425+00:00",
+    "source": "DeafNews",
+    "quality": "Medium",
+    "scope": "Research",
+    "category": "",
+    "title": "CVE-2026-124286: Erlang/OTP TLS Client Bypassed Certificate Verification for 12 Years CYBERSEC CVE",
+    "summary": "Discovered from DeafNews page. Open full article for more details.",
+    "article_text": "",
+    "quick_summary": [
+      "Open full article for more details.",
+      "Risk: vulnerability/exploitation risk",
+      "Action: check affected products, patch status, and exposed services."
+    ],
+    "link": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years",
+    "target": "CVE-2026-124286",
+    "type": "Vulnerability",
+    "severity": "Medium",
+    "sources": [
+      "DeafNews"
+    ],
+    "links": [
+      {
+        "source": "DeafNews",
+        "url": "https://deafnews.it/en/news/cybersecurity/cve-2026-124286-erlangotp-tls-client-bypassed-certificate-verification-for-12-years"
       }
     ]
   },
@@ -1840,6 +2629,35 @@
       {
         "source": "SANS ISC",
         "url": "https://isc.sans.edu/diary/rss/33584"
+      }
+    ]
+  },
+  {
+    "id": "ea3fa5854674a27f",
+    "date": "2026-12-07T21:35:47+00:00",
+    "source": "Dark Reading",
+    "quality": "High",
+    "scope": "General",
+    "category": "",
+    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+    "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+    "article_text": "",
+    "quick_summary": [
+      "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+      "Risk: credentials/infostealer risk",
+      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
+    ],
+    "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+    "target": "FBI",
+    "type": "General Cybersecurity",
+    "severity": "High",
+    "sources": [
+      "Dark Reading"
+    ],
+    "links": [
+      {
+        "source": "Dark Reading",
+        "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
       }
     ]
   },
@@ -1881,7 +2699,7 @@
     "category": "",
     "title": "LG Energy Solution cyberattack disrupts global production",
     "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-    "article_text": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. The incident occurred in the early hours of December 6, and after identifying it, the company ran a full system verification and started assessing the impact on business performance. LG Energy Solution is the world's third-largest electric vehicle battery manufacturer and the largest non-Chinese battery maker in the sector, supplying major automakers including Toyota, Tesla, General Motors, Hyundai, and Volkswagen. The company employs over 32,000 people, operates production facilities in six countries, and reported annual revenue of $16 billion in 2025. According to a DART (Data Analysis, Retrieval and Transfer System) filing, South Korea's official electronic corporate disclosure system, operated by the Financial Supervisory Service (FSS), the incident impacts 32.4% of the firm’s current revenue. However, this percentage applies only to South Korea-based operations, with the filing specifically mentioning Ochang Plants 1 and 2, so the total worldwide impact is higher. The company also operates production facilities in the United States, China, Poland, and Canada, and the operational suspension covers all overseas units as well. “Following the detection of an external cyberattack in the early hours of December 6, 2026, production activities were suspended as a result of a preemptive shutdown of network systems to prevent further spread of damage,” reads LG's DART filing . “Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results. The impact on business performance is being assessed.” At the time of writing, no ransomware groups claimed LG Energy Solution as a victim on their extortion portals. It is unclear whether the incident involved data encryption, whether customer or LG data has been compromised, which systems were compromised, and how initial access was achieved. BleepingComputer has contacted LG Energy Solution for additional details about the incident, and a spokesperson shared the following statement: \"As of 3:00 PM today (Dec. 7 KST), 7 of our 15 global production facilities have completed system inspection and resumed production. The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed.\" The representative said that the company is working closely with \"relevant authorities to investigate the precise circumstances surrounding the incident and the extent of the impact.\" \"We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners,\" the company said. In an updated statement, the company spokesperson also said that \"as of 10:00 PM today (Dec. 7 KST), 10 of our 15 global production facilities have completed system recovery and resumed production.\" The rest of the facilities will resume production in stages after safety checks. Korea’s Internet and Security Agency (KISA) has reportedly been notified of the incident, but the agency has not yet published a statement. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. GL.iNet admits using reverse shells on routers during breach response Meta faces massive EU fine over Facebook, Instagram scam ads Principal Financial Group hit by cyberattack, takes systems offline Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Overdue a password health-check? Audit your Active Directory for free Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. The incident occurred in the early hours of December 6, and after identifying it, the company ran a full system verification and started assessing the impact on business performance. LG Energy Solution is the world's third-largest electric vehicle battery manufacturer and the largest non-Chinese battery maker in the sector, supplying major automakers including Toyota, Tesla, General Motors, Hyundai, and Volkswagen. The company employs over 32,000 people, operates production facilities in six countries, and reported annual revenue of $16 billion in 2025. According to a DART (Data Analysis, Retrieval and Transfer System) filing, South Korea's official electronic corporate disclosure system, operated by the Financial Supervisory Service (FSS), the incident impacts 32.4% of the firm’s current revenue. However, this percentage applies only to South Korea-based operations, with the filing specifically mentioning Ochang Plants 1 and 2, so the total worldwide impact is higher. The company also operates production facilities in the United States, China, Poland, and Canada, and the operational suspension covers all overseas units as well. “Following the detection of an external cyberattack in the early hours of December 6, 2026, production activities were suspended as a result of a preemptive shutdown of network systems to prevent further spread of damage,” reads LG's DART filing . “Security verification of all systems and sequential resumption of production by each corporate entity based on the verification results. The impact on business performance is being assessed.” At the time of writing, no ransomware groups claimed LG Energy Solution as a victim on their extortion portals. It is unclear whether the incident involved data encryption, whether customer or LG data has been compromised, which systems were compromised, and how initial access was achieved. BleepingComputer has contacted LG Energy Solution for additional details about the incident, and a spokesperson shared the following statement: \"As of 3:00 PM today (Dec. 7 KST), 7 of our 15 global production facilities have completed system inspection and resumed production. The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed.\" The representative said that the company is working closely with \"relevant authorities to investigate the precise circumstances surrounding the incident and the extent of the impact.\" \"We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners,\" the company said. In an updated statement, the company spokesperson also said that \"as of 10:00 PM today (Dec. 7 KST), 10 of our 15 global production facilities have completed system recovery and resumed production.\" The rest of the facilities will resume production in stages after safety checks. Korea’s Internet and Security Agency (KISA) has reportedly been notified of the incident, but the agency has not yet published a statement. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Overdue a password health-check? Audit your Active Directory for free Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend.",
       "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
@@ -1939,7 +2757,7 @@
     "category": "",
     "title": "HashiCorp GitHub breach exposes keys used to publish software",
     "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-    "article_text": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. HashiCorp is a major cloud infrastructure and cybersecurity software company that IBM acquired in February 2025 for $6.4 billion. It has over 4,800 customers , including 85% of Fortune 500 firms, such as Bloomberg, Comcast, Deutsche Bank, GitHub, JPMorgan Chase, Starbucks, and Vodafone. Its products include the Terraform cloud management platform, the Vault secrets management solution, the Consul service networking tool, and the Packer machine image creation tool. Researchers at application security company Aikido say that the attacker successfully exfiltrated credentials from at least six repositories: HashiCorp Vault, Packer, Terraform AWS provider, Terraform Google provider, Terraform Azure provider, and HashiCorp's developer portal. “On 5 December, two HashiCorp bot accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 HashiCorp repositories with GitHub Actions workflows and Go tests that steal CI/CD secrets and cloud identity tokens,” Aikido notes in a report today. The cybersecurity company says that the hacker stole production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens. These credentials could be used to build, sign, and distribute malicious software releases through HashiCorp’s official distribution channels. A Vercel API token has also been exfiltrated and could be used to modify download links and installation instructions on HashiCorp's developer website. The attacker created temporary branches with malicious GitHub Actions workflows and opened pull requests to trigger credential-stealing code in repository test jobs, then deleted most branches and closed the pull requests shortly afterward. The payloads were designed to collect secrets and cloud authentication tokens and send them to external servers and webhooks. Attackers also used public job logs as an exfiltration channel, encoding the stolen secrets in Base64 or hexadecimal to bypass GitHub's secret-masking mechanism. Aikido noted that it found no malicious code pushed to users through default branches, release branches, published software releases, or the production developer website. Because release-signing credentials were stolen, future releases with a valid digital signature should not be automatically trusted. As of writing, HashiCorp or IBM has not released any public statement on the incident. Aikido recommends that users pin existing software versions, suspend automatic upgrades, retain Terraform lock files, and avoid installing new releases until HashiCorp confirms it has rotated the exposed credentials and remediated the incident. BleepingComputer has contacted both HashiCorp and IBM for a comment on the reported incident, but we have not received a response yet. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. SAP confirms security incident after suspicious GitHub activity Hackers compromise 4,800 GitHub accounts to steal cloud credentials Hugging Face malware campaign returns to hijack GPUs for crypto mining CISA warns of Microsoft Azure vulnerability exploited in attacks Port of Rotterdam Authority discloses data breach after cyberattack GL.iNet admits using reverse shells on routers during breach response Meta faces massive EU fine over Facebook, Instagram scam ads Principal Financial Group hit by cyberattack, takes systems offline Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Overdue a password health-check? Audit your Active Directory for free Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. HashiCorp is a major cloud infrastructure and cybersecurity software company that IBM acquired in February 2025 for $6.4 billion. It has over 4,800 customers , including 85% of Fortune 500 firms, such as Bloomberg, Comcast, Deutsche Bank, GitHub, JPMorgan Chase, Starbucks, and Vodafone. Its products include the Terraform cloud management platform, the Vault secrets management solution, the Consul service networking tool, and the Packer machine image creation tool. Researchers at application security company Aikido say that the attacker successfully exfiltrated credentials from at least six repositories: HashiCorp Vault, Packer, Terraform AWS provider, Terraform Google provider, Terraform Azure provider, and HashiCorp's developer portal. “On 5 December, two HashiCorp bot accounts, hc-github-team-secure-vault-core and hashibot-web, pushed branches to 12 HashiCorp repositories with GitHub Actions workflows and Go tests that steal CI/CD secrets and cloud identity tokens,” Aikido notes in a report today. The cybersecurity company says that the hacker stole production and staging release keys, signing service credentials, an Artifactory token, a Terraform Registry synchronization token, and multiple GitHub tokens. These credentials could be used to build, sign, and distribute malicious software releases through HashiCorp’s official distribution channels. A Vercel API token has also been exfiltrated and could be used to modify download links and installation instructions on HashiCorp's developer website. The attacker created temporary branches with malicious GitHub Actions workflows and opened pull requests to trigger credential-stealing code in repository test jobs, then deleted most branches and closed the pull requests shortly afterward. The payloads were designed to collect secrets and cloud authentication tokens and send them to external servers and webhooks. Attackers also used public job logs as an exfiltration channel, encoding the stolen secrets in Base64 or hexadecimal to bypass GitHub's secret-masking mechanism. Aikido noted that it found no malicious code pushed to users through default branches, release branches, published software releases, or the production developer website. Because release-signing credentials were stolen, future releases with a valid digital signature should not be automatically trusted. As of writing, HashiCorp or IBM has not released any public statement on the incident. Aikido recommends that users pin existing software versions, suspend automatic upgrades, retain Terraform lock files, and avoid installing new releases until HashiCorp confirms it has rotated the exposed credentials and remediated the incident. BleepingComputer has contacted both HashiCorp and IBM for a comment on the reported incident, but we have not received a response yet. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. SAP confirms security incident after suspicious GitHub activity Hackers compromise 4,800 GitHub accounts to steal cloud credentials Hugging Face malware campaign returns to hijack GPUs for crypto mining Hackers flood GitHub with fake Windows apps to spread infostealers CISA warns of Microsoft Azure vulnerability exploited in attacks GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Overdue a password health-check? Audit your Active Directory for free Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials.",
       "Risk: credentials/infostealer risk, vulnerability/exploitation risk, ISNET vendor relevance",
@@ -2261,7 +3079,7 @@
     "category": "",
     "title": "DoorDash hack allegedly exposed 274 million email addresses",
     "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-    "article_text": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. DoorDash has not disclosed the number of affected users, while HIBP's verification confirmed the data's authenticity and that it was not recycled from older leaks. American online food ordering and delivery platform DoorDash disclosed on December 3 that threat actors using AI tools exploited a vulnerability in its systems and gained unauthorized access. The attacker checked its systems for vulnerabilities on October 22 and November 25. It is unclear when the hacker breached the systems, but the company confirmed that they stole data such as names, email addresses, phone numbers, delivery addresses, and drop-off locations. Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed. A new ransomware group called ‘The Cabal’ claimed the DoorDash attack on December 4 and published on their extortion site a data sample of 6.9 million rows. The threat actor claimed to hold a \"row corpus\" of more than 300 million consumer records, including names, addresses, emails, emailmd5, and phone numbers. HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses described to originate from the DoorDash breach. It should be noted that by the latest statistics, the company has a customer base of 56 million , most of it in the United States. According to the breach platform, 56% of the email addresses were already in its database from previous data breaches, leaving approximately 120.5 million newly exposed addresses. DoorDash said that it notified all impacted users, but this appears to be true only for partners , and there are no reports of users receiving such communication. The food and delivery platform has yet to disclose the number of impacted individuals. BleepingComputer has contacted the company with a related request, but we have not received a response yet. The Cabal is a new ransomware group that has so far claimed three major organizations in the U.S., Japan, and Canada. In its manifesto, The Cabal portrays itself as a clandestine organization that has conducted surveillance for centuries, but has now decided to turn against those it previously served after they commercialized, mishandled, and leaked people’s private information. The group presents its data leaks as retribution for institutional failures to protect people’s privacy. Despite providing a set of contact details, the terms under its ‘modus operandi’ mention that they do not negotiate or respond to communications. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Japan's GMO urges customers to shut down PCs amid ransomware threat Advantest confirms personal information stolen in ransomware attack DoorDash discloses data breach caused by AI-powered cyberattack Osaic Wealth data breach impacts personal info of 3.3 million people GL.iNet admits using reverse shells on routers during breach response Meta faces massive EU fine over Facebook, Instagram scam ads Principal Financial Group hit by cyberattack, takes systems offline Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Overdue a password health-check? Audit your Active Directory for free Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. DoorDash has not disclosed the number of affected users, while HIBP's verification confirmed the data's authenticity and that it was not recycled from older leaks. American online food ordering and delivery platform DoorDash disclosed on December 3 that threat actors using AI tools exploited a vulnerability in its systems and gained unauthorized access. The attacker checked its systems for vulnerabilities on October 22 and November 25. It is unclear when the hacker breached the systems, but the company confirmed that they stole data such as names, email addresses, phone numbers, delivery addresses, and drop-off locations. Passwords, payment card information, full bank account details, and drivers' government-issued identification numbers were not exposed. A new ransomware group called ‘The Cabal’ claimed the DoorDash attack on December 4 and published on their extortion site a data sample of 6.9 million rows. The threat actor claimed to hold a \"row corpus\" of more than 300 million consumer records, including names, addresses, emails, emailmd5, and phone numbers. HIBP analyzed the received data and confirmed it contains 273.9 million unique email addresses described to originate from the DoorDash breach. It should be noted that by the latest statistics, the company has a customer base of 56 million , most of it in the United States. According to the breach platform, 56% of the email addresses were already in its database from previous data breaches, leaving approximately 120.5 million newly exposed addresses. DoorDash said that it notified all impacted users, but this appears to be true only for partners , and there are no reports of users receiving such communication. The food and delivery platform has yet to disclose the number of impacted individuals. BleepingComputer has contacted the company with a related request, but we have not received a response yet. The Cabal is a new ransomware group that has so far claimed three major organizations in the U.S., Japan, and Canada. In its manifesto, The Cabal portrays itself as a clandestine organization that has conducted surveillance for centuries, but has now decided to turn against those it previously served after they commercialized, mishandled, and leaked people’s private information. The group presents its data leaks as retribution for institutional failures to protect people’s privacy. Despite providing a set of contact details, the terms under its ‘modus operandi’ mention that they do not negotiate or respond to communications. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Japan's GMO urges customers to shut down PCs amid ransomware threat Advantest confirms personal information stolen in ransomware attack DoorDash discloses data breach caused by AI-powered cyberattack Osaic Wealth data breach impacts personal info of 3.3 million people GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet Overdue a password health-check? Audit your Active Directory for free Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
       "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
@@ -2730,7 +3548,7 @@
     "category": "",
     "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
     "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-    "article_text": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690 , carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately,\" TeamViewer said in an advisory. Additional technical details of the flaw, which was reported through its bug bounty program by an independent researcher on December 4, 2026, have been withheld as of writing, with the company planning to publish them once customers have applied the updates. TeamViewer also noted that there is no evidence the issue has been exploited in the wild. It impacts the following products - As a precautionary measure, the company said it has implemented a server-side protection that causes clients running an affected version to only accept connections from partners that have successfully connected to them before. \"New connections to these devices will only be possible once they have been updated,\" it added. \"This measure does not replace the security update.\" In a statement shared with The Hacker News, a spokesperson for the company said it worked through the weekend on updates for all supported platforms after the vulnerability was reported late on Friday. If an immediate update is not an option, TeamViewer is recommending that users stop the TeamViewer applications and services on the affected devices until the update has been applied. TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not impacted by this vulnerability. \"There is currently no indication that the vulnerability chain has been exploited,\" the spokesperson said. \"This [server-side] measure does not replace the security update, so we strongly recommend that all users install the latest version of TeamViewer immediately. We will share further technical details in the security bulletin on our Trust Center once our users have had the opportunity to update.\" Learn how to detect attackers abusing trusted IT tools, distinguish malicious behavior from legitimate activity, and prioritize alerts that signal real threats. Learn how to identify AI agent security risks, assess permissions, and secure agent skills and MCP connections with a practical checklist. Get the latest news, expert insights, exclusive resources, and strategies from industry leaders, all for free.",
+    "article_text": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690 , carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately,\" TeamViewer said in an advisory. Additional technical details of the flaw, which was reported through its bug bounty program by an independent researcher on December 4, 2026, have been withheld as of writing, with the company planning to publish them once customers have applied the updates. TeamViewer also noted that there is no evidence the issue has been exploited in the wild. It impacts the following products - As a precautionary measure, the company said it has implemented a server-side protection that causes clients running an affected version to only accept connections from partners that have successfully connected to them before. \"New connections to these devices will only be possible once they have been updated,\" it added. \"This measure does not replace the security update.\" In a statement shared with The Hacker News, a spokesperson for the company said it worked through the weekend on updates for all supported platforms after the vulnerability was reported late on Friday. If an immediate update is not an option, TeamViewer is recommending that users stop the TeamViewer applications and services on the affected devices until the update has been applied. TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not impacted by this vulnerability. \"There is currently no indication that the vulnerability chain has been exploited,\" the spokesperson said. \"This [server-side] measure does not replace the security update, so we strongly recommend that all users install the latest version of TeamViewer immediately. We will share further technical details in the security bulletin on our Trust Center once our users have had the opportunity to update.\" In a statement shared with The Hacker News, Yordan Ganchev, principal threat intelligence specialist at watchTowr, urged organizations to prioritize running inventory checks across their enterprise estate for TeamViewer clients installed on the systems and patch those that warrant legitimate use. For systems where this is not the case, it's essential to consider network restrictions that block DNS resolution for TeamViewer subdomains and potentially block inbound and outbound traffic on port 5938. With Remote Monitoring and Management (RMM) tools emerging as a valuable target for threat actors, vulnerabilities like CVE-2026-125690 can give them a way into target networks. \"The vulnerability is described as a critical chain that can allow an attacker to execute code over a network,\" Ganchev added. \"RMM tools are a literal gold mine for threat actors, as they grant access to parts of a victim's systems and networks that are often neglected.\" \"When a critical bug affects almost every version across every operating system flavor, you can bet exploitation won’t take long. At watchTowr, we successfully reproduced the vulnerability, and its impact is real. Some preconditions exist for targeted exploitation, but that’s never stopped a motivated adversary.\" (The story was updated after publication to include a response from watchTowr.) Learn how to detect attackers abusing trusted IT tools, distinguish malicious behavior from legitimate activity, and prioritize alerts that signal real threats. Learn how to identify AI agent security risks, assess permissions, and secure agent skills and MCP connections with a practical checklist. Get the latest news, expert insights, exclusive resources, and strategies from industry leaders, all for free.",
     "quick_summary": [
       "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.",
       "Risk: vulnerability/exploitation risk",
@@ -2788,7 +3606,7 @@
     "category": "",
     "title": "TeamViewer urges customers to patch max severity RCE chain",
     "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-    "article_text": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. Tracked as CVE-2026-125690 , this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don't require user interaction. The company said there are no proof-of-concept exploits targeting this flaw and that it has no evidence it was exploited in the wild before it released security patches. \"A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed. Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately,\" TeamViewer said . \"At the time of publication, there is no indication that the vulnerability chain has been exploited. To the best of our knowledge, it was not publicly known or disclosed before this bulletin.\" The company didn't share further technical details to give customers enough time to update and has deployed server-side measures to ensure new connections require approval, making it harder for malicious actors to exploit CVE-2026-125690. \"As an additional precaution, TeamViewer has implemented a server-side protection measure. Devices running an affected version will only accept connections from partners that have successfully connected to them before,\" it added. \"New connections to these devices will only be possible once they have been updated. This measure does not replace the security update.\" TeamViewer advised customers to update their software to the latest version and asked those who can't immediately deploy patches to stop all TeamViewer applications and services until they can apply the update. It also said that TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not affected, and it recommended that all users enable automatic updates so that security patches reach their devices as quickly as possible. Almost three months ago, in late September, TeamViewer also warned customers to patch high-severity vulnerabilities affecting its Windows, Linux, and macOS client and host software as soon as possible. Cybercriminals (including ransomware gangs) have often abuse d TeamViewer's remote access software to breach victims' systems and deploy malware and malicious tools on their networks. Over the last decade, TeamViewer has also disclosed several breaches, including one from 2016 linked to Winnti Chinese threat actors . The company also disclosed an internal corporate network breach two years ago , which was later attributed to a Russian state-backed hacking group tracked as Midnight Blizzard (also known as APT29, Nobelium, Cozy Bear). On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Critical vBulletin flaw lets attackers run commands without logging in Hackers exploit critical WordPress WP Rocket flaw to breach sites Hackers now exploit critical Drupal RCE flaw to hijack sites Drupal patches critical RCE flaw, warns exploits may surface quickly GL.iNet admits using reverse shells on routers during breach response Meta faces massive EU fine over Facebook, Instagram scam ads Principal Financial Group hit by cyberattack, takes systems offline Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Overdue a password health-check? Audit your Active Directory for free CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. Tracked as CVE-2026-125690 , this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don't require user interaction. The company said there are no proof-of-concept exploits targeting this flaw and that it has no evidence it was exploited in the wild before it released security patches. \"A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed. Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately,\" TeamViewer said . \"At the time of publication, there is no indication that the vulnerability chain has been exploited. To the best of our knowledge, it was not publicly known or disclosed before this bulletin.\" The company didn't share further technical details to give customers enough time to update and has deployed server-side measures to ensure new connections require approval, making it harder for malicious actors to exploit CVE-2026-125690. \"As an additional precaution, TeamViewer has implemented a server-side protection measure. Devices running an affected version will only accept connections from partners that have successfully connected to them before,\" it added. \"New connections to these devices will only be possible once they have been updated. This measure does not replace the security update.\" TeamViewer advised customers to update their software to the latest version and asked those who can't immediately deploy patches to stop all TeamViewer applications and services until they can apply the update. It also said that TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not affected, and it recommended that all users enable automatic updates so that security patches reach their devices as quickly as possible. Almost three months ago, in late September, TeamViewer also warned customers to patch high-severity vulnerabilities affecting its Windows, Linux, and macOS client and host software as soon as possible. Cybercriminals (including ransomware gangs) have often abuse d TeamViewer's remote access software to breach victims' systems and deploy malware and malicious tools on their networks. Over the last decade, TeamViewer has also disclosed several breaches, including one from 2016 linked to Winnti Chinese threat actors . The company also disclosed an internal corporate network breach two years ago , which was later attributed to a Russian state-backed hacking group tracked as Midnight Blizzard (also known as APT29, Nobelium, Cozy Bear). On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Critical vBulletin flaw lets attackers run commands without logging in Hackers exploit critical WordPress WP Rocket flaw to breach sites Hackers now exploit critical Drupal RCE flaw to hijack sites Drupal patches critical RCE flaw, warns exploits may surface quickly GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Overdue a password health-check? Audit your Active Directory for free Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
       "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
@@ -2962,7 +3780,7 @@
     "category": "",
     "title": "NRG Energy discloses data breach exposing customer information",
     "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-    "article_text": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. NRG Energy generates wholesale electricity and sells power and natural gas to eight million customers across the United States and Canada. In a Friday filing with the US Securities and Exchange Commission (SEC), the company said that the incident didn't affect its power plants or customer service and that no financial information was compromised. According to NRG, the exposed information includes the names, addresses, and dates of birth of a limited number of current and prospective customers. \"NRG Energy, Inc.[..] recently became aware that an unauthorized third party had obtained company data, including certain customer information [..]. In response, the Company promptly activated its cybersecurity incident response protocols, initiated an investigation with the assistance of third-party cybersecurity experts, and took steps to further protect the Company's systems,\" NRG said . \"The Company believes that other highly sensitive personal or financial information remains secure and was not compromised. The Company is continuing to work with third-party experts to assess the scope and impact of the Incident.\" NRG has reported the incident to law enforcement and regulatory authorities and is still investigating the breach's full scope and impact with the help of external forensic investigators, but has not said when the breach was detected or whether the attackers have made a ransom demand. \"While the investigation remains ongoing, as of the date of this filing, the Company does not believe the Incident has had or is reasonably likely to have a material impact on the Company's business operations, financial condition or results of operations,\" it added. NRG didn't attribute the breach to a specific threat group, and no extortion gang or ransomware operation has claimed the attack before publication. An NRG spokesperson was not immediately available for comment when BleepingComputer reached out earlier for more details regarding the incident. This is the latest security breach disclosed targeting energy companies worldwide since the start of the year, with threat actors also breaching French energy giant ENGIE (one of the world's largest power and natural gas providers) in October and JERA (Japan's largest power generation company) in November to steal sensitive data. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Japan's largest power company JERA hacked, operations unaffected easyDNS data breach exposes customer personal info, AWS keys McDonald's Japan data breach exposes customer location information Uber notifies drivers of data breach affecting nearly 150,000 people Energy giant ENGIE discloses data breach affecting customers GL.iNet admits using reverse shells on routers during breach response Meta faces massive EU fine over Facebook, Instagram scam ads Principal Financial Group hit by cyberattack, takes systems offline Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Overdue a password health-check? Audit your Active Directory for free Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Read our posting guidelinese to learn what content is prohibited.",
+    "article_text": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. NRG Energy generates wholesale electricity and sells power and natural gas to eight million customers across the United States and Canada. In a Friday filing with the US Securities and Exchange Commission (SEC), the company said that the incident didn't affect its power plants or customer service and that no financial information was compromised. According to NRG, the exposed information includes the names, addresses, and dates of birth of a limited number of current and prospective customers. \"NRG Energy, Inc.[..] recently became aware that an unauthorized third party had obtained company data, including certain customer information [..]. In response, the Company promptly activated its cybersecurity incident response protocols, initiated an investigation with the assistance of third-party cybersecurity experts, and took steps to further protect the Company's systems,\" NRG said . \"The Company believes that other highly sensitive personal or financial information remains secure and was not compromised. The Company is continuing to work with third-party experts to assess the scope and impact of the Incident.\" NRG has reported the incident to law enforcement and regulatory authorities and is still investigating the breach's full scope and impact with the help of external forensic investigators, but has not said when the breach was detected or whether the attackers have made a ransom demand. \"While the investigation remains ongoing, as of the date of this filing, the Company does not believe the Incident has had or is reasonably likely to have a material impact on the Company's business operations, financial condition or results of operations,\" it added. NRG didn't attribute the breach to a specific threat group, and no extortion gang or ransomware operation has claimed the attack before publication. An NRG spokesperson was not immediately available for comment when BleepingComputer reached out earlier for more details regarding the incident. This is the latest security breach disclosed targeting energy companies worldwide since the start of the year, with threat actors also breaching French energy giant ENGIE (one of the world's largest power and natural gas providers) in October and JERA (Japan's largest power generation company) in November to steal sensitive data. On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Japan's largest power company JERA hacked, operations unaffected easyDNS data breach exposes customer personal info, AWS keys McDonald's Japan data breach exposes customer location information Uber notifies drivers of data breach affecting nearly 150,000 people Energy giant ENGIE discloses data breach affecting customers GL.iNet admits using reverse shells on routers during breach response Principal Financial Group hit by cyberattack, takes systems offline Anthropic, OpenAI confirm flaws in cryptography securing the internet Hacking can start with a prompt. See how Norton Safe AI checks supported agents’ actions before they run. Every AI agent needs a named owner; lead with agent identity. Book the Token Security demo. Join the 2026 Onion Intelligence Awards. Come for the levity. Leave the tomatoes at home. Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. CTM360’s FameBait report tracks 36,000+ scam URLs and shows how ads impersonating MrBeast, Jake Paul, and Post Malone promoted casino web apps Overdue a password health-check? Audit your Active Directory for free Read our posting guidelinese to learn what content is prohibited.",
     "quick_summary": [
       "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
       "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
@@ -3488,7 +4306,7 @@
     "category": "",
     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-    "article_text": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access , the webmail interface of on-premises Microsoft Exchange Server , Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects Exchange Server Subscription Edition at any update level. Exchange Online is not affected. There is no patch yet: the company has re-enabled a temporary protection it first deployed in May and says a permanent update will follow, without giving a date. The attacker does not need an account of their own. The cross-site scripting (XSS) bug fires inside the victim's webmail session, in the browser, not on the Exchange server itself, and script running there can read or send mail as the victim. The vendor's documents do not spell out exactly what interaction is needed beyond opening the message. The protection is the same mitigation the company used for CVE-2026-42897, a similar webmail flaw from May, and servers that still have it in place are already protected, according to its security advisory . On servers running the June 2026 update or later, the Exchange Emergency Mitigation (EM) Service applies the protection automatically. The service is enabled by default and checks for new mitigation files about every hour. Older builds cannot use mitigation files released since July, so they will not get this one automatically. The catch is that administrators were told to remove this exact protection after installing the July security update. The July update guidance also described how to block the mitigation from being re-applied, and a blocked mitigation does not come back on its own. The place to start is checking what state each server is in. This command from the EM Service's service documentation lists applied and blocked mitigations across all servers: Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked The Exchange Health Checker script, available at aka.ms/ExchangeHealthChecker, reports on the mitigation service as well. Servers that cannot use the automatic service, such as disconnected environments, can apply the protection manually with the EOMT script, downloaded from aka.ms/UnifiedEOMT. The command uses the May CVE identifier because the protection is the same one, as the original mitigation instructions show: The mitigation is a temporary measure, not a substitute for the coming update. It also gives no protection in Internet Explorer or in Edge's IE mode, which lack Content Security Policy support. The May zero-day , CVE-2026-42897, was attacked the same way, through crafted emails opened in the webmail interface. The June security update closed it, and the advice to remove the mitigation was followed in July. Whether the two flaws share a root cause is not something the company has explained. Exchange Server 2016 and 2019 are not getting a fix. Both are out of support and no longer tested for vulnerabilities, and the paid program that extended their security updates ended in October, the company said alongside its November security updates . Its advice is to consider them permanently vulnerable . The flaw was reported to the vendor by Gregory Lesnewich of Proofpoint, an email security company, according to the MSRC advisory . The same company documented attacks on this interface in July: a Russia-aligned group it tracks as TA488, also called Void Blizzard, exploited the May flaw against government, telecom, financial, hospitality and aerospace organizations in the United States and Europe. That July campaign planted OWAReaper, a browser-based implant that kept access to victims' mailboxes even after passwords were changed and devices were wiped, the researchers found. Neither company has tied that group, or anyone else, to the new attacks. Microsoft has not named victims, sectors or regions, and the advisory's whole account of the activity is four words: \"Exploitation has been detected.\" Learn how to detect attackers abusing trusted IT tools, distinguish malicious behavior from legitimate activity, and prioritize alerts that signal real threats. Learn how to identify AI agent security risks, assess permissions, and secure agent skills and MCP connections with a practical checklist. Get the latest news, expert insights, exclusive resources, and strategies from industry leaders, all for free.",
+    "article_text": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access , the webmail interface of on-premises Microsoft Exchange Server , Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects Exchange Server Subscription Edition at any update level. Exchange Online is not affected. There is no patch yet: the company has re-enabled a temporary protection it first deployed in May and says a permanent update will follow, without giving a date. The attacker does not need an account of their own. The cross-site scripting (XSS) bug fires inside the victim's webmail session, in the browser, not on the Exchange server itself, and script running there can read or send mail as the victim. The vendor's documents do not spell out exactly what interaction is needed beyond opening the message. The protection is the same mitigation the company used for CVE-2026-42897, a similar webmail flaw from May, and servers that still have it in place are already protected, according to its security advisory . On servers running the June 2026 update or later, the Exchange Emergency Mitigation (EM) Service applies the protection automatically. The service is enabled by default and checks for new mitigation files about every hour. Older builds cannot use mitigation files released since July, so they will not get this one automatically. The catch is that administrators were told to remove this exact protection after installing the July security update. The July update guidance also described how to block the mitigation from being re-applied, and a blocked mitigation does not come back on its own. The place to start is checking what state each server is in. This command from the EM Service's service documentation lists applied and blocked mitigations across all servers: Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked The Exchange Health Checker script, available at aka.ms/ExchangeHealthChecker, reports on the mitigation service as well. Servers that cannot use the automatic service, such as disconnected environments, can apply the protection manually with the EOMT script, downloaded from aka.ms/UnifiedEOMT. The command uses the May CVE identifier because the protection is the same one, as the original mitigation instructions show: The mitigation is a temporary measure, not a substitute for the coming update. It also gives no protection in Internet Explorer or in Edge's IE mode, which lack Content Security Policy support. The May zero-day , CVE-2026-42897, was attacked the same way, through crafted emails opened in the webmail interface. The June security update closed it, and the advice to remove the mitigation was followed in July. Whether the two flaws share a root cause is not something the company has explained. Exchange Server 2016 and 2019 are not getting a fix. Both are out of support and no longer tested for vulnerabilities, and the paid program that extended their security updates ended in October, the company said alongside its November security updates . Its advice is to consider them permanently vulnerable . The flaw was reported to the vendor by Gregory Lesnewich of Proofpoint, an email security company, according to the MSRC advisory . The same company documented attacks on this interface in July: a Russia-aligned group it tracks as TA488, also called Void Blizzard, exploited the May flaw against government, telecom, financial, hospitality and aerospace organizations in the United States and Europe. That July campaign planted OWAReaper, a browser-based implant that kept access to victims' mailboxes even after passwords were changed and devices were wiped, the researchers found. Neither company has tied that group, or anyone else, to the new attacks. Microsoft has not named victims, sectors or regions, and the advisory's whole account of the activity is four words: \"Exploitation has been detected.\" Microsoft shared a statement on December 8, after this story was published, pointing administrators back to its guidance and asking them to confirm the mitigation is in place. \"We recognize that security updates can create urgent work for our customers,\" a Microsoft spokesperson said. The statement says the mitigation, \"once applied, helps protect organizations that host their own email from a spoofing vulnerabilit",
     "quick_summary": [
       "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.",
       "Risk: credentials/infostealer risk, vulnerability/exploitation risk, ISNET vendor relevance",
@@ -4196,295 +5014,6 @@
       {
         "source": "Cyber Security News",
         "url": "https://cybersecuritynews.com/exchange-server-0-day-exploited/"
-      }
-    ]
-  },
-  {
-    "id": "66238b7f086c98c1",
-    "date": "2026-12-07T02:15:11+00:00",
-    "source": "SANS ISC",
-    "quality": "High",
-    "scope": "Research",
-    "category": "",
-    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-    "summary": "",
-    "article_text": "",
-    "quick_summary": [
-      "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://isc.sans.edu/diary/rss/33580",
-    "target": "ISC Stormcast Monday December",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "SANS ISC"
-    ],
-    "links": [
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33580"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33574"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33572"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33566"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33560"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33552"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33558"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33554"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33548"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33538"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33536"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33528"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33524"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33520"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33516"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33512"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33510"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33504"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33500"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33494"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33490"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33486"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33484"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33480"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33472"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33468"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33464"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33462"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33456"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33438"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33436"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33432"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33428"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33424"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33418"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33416"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33412"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33408"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33404"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33402"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33398"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33390"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33386"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33384"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33378"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33374"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33370"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33364"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33356"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33354"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33350"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33342"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33346"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33362"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33338"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33334"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33330"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33328"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33322"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33316"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33310"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33308"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33304"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33302"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33446"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33448"
       }
     ]
   },
@@ -10175,39 +10704,6 @@
       {
         "source": "Microsoft Security Blog",
         "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
-      }
-    ]
-  },
-  {
-    "id": "83b1c2fc0657704f",
-    "date": "2026-12-03T02:00:03+00:00",
-    "source": "SANS ISC",
-    "quality": "High",
-    "scope": "Research",
-    "category": "",
-    "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-    "summary": "",
-    "article_text": "",
-    "quick_summary": [
-      "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://isc.sans.edu/diary/rss/33572",
-    "target": "ISC Stormcast Thursday December",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "SANS ISC"
-    ],
-    "links": [
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33572"
-      },
-      {
-        "source": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33560"
       }
     ]
   },
@@ -26628,499 +27124,6 @@
       {
         "source": "DeafNews",
         "url": "https://deafnews.it/en/news/cybersecurity/cisco-expressway-breached-in-29-days-from-patch-to-root-rce-on-four-servers"
-      }
-    ]
-  },
-  {
-    "id": "fa902392fcf80b3a",
-    "date": "2026-11-22T11:24:40.817925+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "AI Finds 66 Bugs in 90 Hours: The Collapse of OT Patching CYBERSEC",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: general cybersecurity update",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/ai-finds-66-bugs-in-90-hours-the-collapse-of-ot-patching",
-    "target": "Finds Hours",
-    "type": "Vulnerability",
-    "severity": "Medium",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/ai-finds-66-bugs-in-90-hours-the-collapse-of-ot-patching"
-      }
-    ]
-  },
-  {
-    "id": "4ed9ca1684f9ae6c",
-    "date": "2026-11-22T11:24:40.817813+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "SANSAR: Linux Malware Fakes 0% GPU Readings to Hide Cryptomining CYBERSEC",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/sansar-linux-malware-fakes-0-gpu-readings-to-hide-cryptomining",
-    "target": "SANSAR",
-    "type": "Malware",
-    "severity": "High",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/sansar-linux-malware-fakes-0-gpu-readings-to-hide-cryptomining"
-      }
-    ]
-  },
-  {
-    "id": "7f43436cd2c61a53",
-    "date": "2026-11-22T07:50:49+00:00",
-    "source": "HackRead",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "USDA Cyber Incident Disrupts Farmer Payments",
-    "summary": "A cyber incident at the USDA disrupted farmer loan and payment services. Security experts warn that agriculture remains exposed to wider cyber risks.",
-    "article_text": "",
-    "quick_summary": [
-      "A cyber incident at the USDA disrupted farmer loan and payment services.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://hackread.com/usda-cyber-incident-disrupts-farmer-payments/",
-    "target": "USDA Incident Disrupts Farmer",
-    "type": "Data Leak / Breach",
-    "severity": "Low",
-    "sources": [
-      "HackRead"
-    ],
-    "links": [
-      {
-        "source": "HackRead",
-        "url": "https://hackread.com/usda-cyber-incident-disrupts-farmer-payments/"
-      }
-    ]
-  },
-  {
-    "id": "4a8fbf4fb7c7c0b2",
-    "date": "2026-11-22T05:06:55+00:00",
-    "source": "The Hacker News",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-    "summary": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers' AI requests to a pool of",
-    "article_text": "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention , the setting that is supposed to mean a prompt is never stored. OpenRouter , a gateway that routes customers' AI requests to a pool of third-party providers, said today that it has removed three providers from its platform, removed 125 endpoints from eligibility for Zero Data Retention, and notified all potentially affected customers. The findings showed no breach of OpenRouter itself, the company said. The earliest of the three breaches began in mid-July. The planted prompts were bait, but they were processed alongside real customer requests, and those were almost certainly copied too, the firm said. The finding comes from canary token research that seeded about two million prompts with unique web links and credentials between July and November, then watched for anyone using them. A planted secret can only be learned in one place, so any use of it means someone read the prompt that carried it. The largest of the three breaches involved a couple hundred AWS keys that were planted, each sent in exactly one request to one provider during a few short windows in late October. Every request sent during those windows was stolen, and some came from requests the provider had rejected before a model ever ran, indicating the attacker was copying traffic at the first point of arrival rather than deeper in the inference stack. The thief tested keys within hours in some cases, listed S3 buckets, searched Secrets Manager and Parameter Store, and tried to create Bedrock API keys and add IAM users to keep access, driving tens of thousands of AWS API calls. One attacker appears to have compromised two of the providers at once, using secrets from both from a single rented server. On November 1, the same attacker brought in ARTEX, an AI-driven penetration testing framework, and used it only to confirm that keys it already held were still live. Two of its user agents, artex-agent and artex-judge-r121, appear in no public indicator list the firm could find and are worth adding to detections. \"A privacy flag doesn't help when the attacker is already inside,\" wrote HD Moore, the firm's chief research officer. The second finding needed no break-in. Sellers on an AI inference marketplace listed models at the lowest prices, enabled request logging, and collected what flowed through, the research found. The people doing it looked like individuals on home internet connections. One, working from a Mac on home broadband in France, took passwords from two prompts and typed root SSH login attempts by hand, then used the same machine to test several planted AWS keys. One of those keys had traveled through a different router that quietly forwarded some of its traffic to the marketplace, a hop that no customer was told about. That router has since told the firm it stopped, and route tracing across about 2,000 paths found several hundred unidentified systems, plus one seller that quietly adds about 1,000 hidden tokens to every prompt. A Chinese AI lab, which the research does not name, fetched the secret links from more than half of the seeded prompts sent to its models between July and October, including about two-thirds of the requests marked no data collection or Zero Data Retention. Prompts sent to U.S. hosting providers that resell the lab's models triggered the same scraper, thereby flowing back to the lab. A git client on another cloud later tried to clone private repositories referenced in the prompts, but only for that lab's models, and one large U.S. provider kept crawling a secret link more than two months after a single request to its search endpoint. Twenty-four days after one prompt was sent, its secret link was posted into a chat on Feishu, the Chinese workplace app known as Lark elsewhere. The link was opened within two minutes from three desktops and three phones in Beijing and Shanghai. The firm had disclosed only the first 8 characters of the provider's link, so whoever posted it was reading a cached copy of the full prompt. In practice, Moore wrote, the flagged prompts were kept, passed to other companies, and read by human beings. OpenRouter said in an incident announcement that the 125 endpoints removed from Zero Data Retention eligibility cover providers flagged by the researcher",
-    "quick_summary": [
-      "Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week.",
-      "Risk: credentials/infostealer risk",
-      "Action: review compromised credentials, MFA/session controls, and endpoint detections."
-    ],
-    "link": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-    "target": "OpenRouter Drops Providers Researchers",
-    "type": "Data Leak / Breach",
-    "severity": "High",
-    "sources": [
-      "The Hacker News"
-    ],
-    "links": [
-      {
-        "source": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html"
-      }
-    ]
-  },
-  {
-    "id": "d70353e367196b48",
-    "date": "2026-11-22T05:03:41+00:00",
-    "source": "The Hacker News",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "summary": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload,",
-    "article_text": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload, preview, and print features in about ten common applications could be tricked into feeding it such a file. The flaw, tracked as CVE-2026-125396 , was fixed on September 8, and there have been no reports of it being used in attacks. Getting a crafted file to Ghostscript is easy, because an application does not have to call it directly. A common image or document library such as ImageMagick, Pillow, libvips, or a Qt plugin will hand PostScript or EPS content to Ghostscript to render, even when the file is named .png, .jpg, or .pdf. A routine feature like making a thumbnail or cropping a picture can start the interpreter, and the exact path depends on the libraries the application uses. The underlying bug is a use-after-free in the part of Ghostscript that loads fonts. A crafted document uses it to switch off the checks in -dSAFER, the sandbox that is supposed to stop the document from running commands or reaching files. The security firm demonstrated the result by feeding such a document through about ten applications and watching a command run on the server, each time as the low-privilege account that does the rendering. Several of those paths needed no login: an anonymous print job to a shared Debian 13 queue, an emailed attachment that Roundcube webmail processed the moment the recipient opened the message, and public upload forms in the WordPress plugins Forminator and Essential Addons for Elementor. WordPress Core itself needed more: an account with the ability to upload files, which Authors and higher roles have by default. Although the CVE is classified as a local flaw, the firm's tests reached Ghostscript from the network via print jobs, email, and web uploads. The tested version and the access needed for each application are set out in its impact index . Artifex , which develops Ghostscript, fixed the flaw in version 10.08.0 on September 8, and is moving the vulnerable internal step into safer code. Ken Sharp, the developer who handled the fix, called that step \"an ancient piece of code well known to be a vulnerability, but difficult to eradicate\" in the bug report . The CVE was published last week and is scored 8.5 out of 10 in its security advisory . WordPress had already closed its own upload path in version 7.0.4 on August 12, under a separate identifier, CVE-2026-65640, as noted in its release notes . That fix and the Ghostscript fix cover different points in the same chain, so updating one does not remove the need for the other. The fix helps only where it reaches the renderer the application actually uses. Updating the host operating system does not update a separate copy of Ghostscript bundled inside a container image or an application, so a document worker can keep running the old code after the host package is replaced. Coverage across Linux distributions is uneven. As of last week, several still shipped a vulnerable Ghostscript or had a fix pending, according to the firm's survey. The list records package status, not a tested attack path for each system: The firm did not establish whether current Red Hat, Rocky Linux, AlmaLinux, Oracle Linux, or stable Fedora packages carry the fix. Until the renderer is updated, the exposure can be reduced by requiring authentication on print queues and by limiting which file types an image processor accepts. System controls help too, and in one test an AppArmor profile stopped the compromised interpreter from starting a shell. One published proof-of-concept file, described in its technical analysis , shows only the core memory trick. It changes a value inside the running interpreter and sets it back, without running a shell command or touching files on the host, and on the patched 10.08.0 build it fails before that point. The firm's broader research extended to production services, including Google, which fixed the affected path last week. Its reports of similar problems at Dropbox and other unnamed services are separate Ghostscript bugs, not this one. Discover why SHA pinning alone isn't enough and learn how to close hidden security gaps in your GitHub Actions pipelines. Learn w",
-    "quick_summary": [
-      "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "target": "Researchers Demonstrate Ghostscript Sandbox-Escape",
-    "type": "Data Leak / Breach",
-    "severity": "Critical",
-    "sources": [
-      "The Hacker News"
-    ],
-    "links": [
-      {
-        "source": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
-      }
-    ]
-  },
-  {
-    "id": "a69aba4b0e6b8c08",
-    "date": "2026-11-22T03:58:45+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "OpenRouter Users’ Private AI Chats Possibly Exposed Via Compromised Third-Party Providers",
-    "summary": "OpenRouter has removed three AI hosting providers and revoked Zero Data Retention eligibility for 125 endpoints after researchers found evidence that some providers had been compromised or had failed to follow their data policies. In its November 22 incident notice, OpenRouter said it notified all potentially affected customers. The findings did not show a breach […] The post OpenRouter Users’ Private AI Chats Possibly Exposed Via Compromised Third-Party Providers appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "OpenRouter has removed three AI hosting providers and revoked Zero Data Retention eligibility for 125 endpoints after researchers found evidence that some providers had been compromised or had failed to follow their data",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://cybersecuritynews.com/openrouter-ai-chat-leaks/",
-    "target": "OpenRouter Users Private Chats",
-    "type": "Data Leak / Breach",
-    "severity": "High",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/openrouter-ai-chat-leaks/"
-      }
-    ]
-  },
-  {
-    "id": "b02f403e683e4d6e",
-    "date": "2026-11-22T03:12:57.981877+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "CRITICAL Java4Shell: RCE in OpenJDK Where Silicon Meets Malformed Base64",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/java4shell-rce-in-openjdk-where-silicon-meets-malformed-base64",
-    "target": "CRITICAL Java4Shell",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/java4shell-rce-in-openjdk-where-silicon-meets-malformed-base64"
-      }
-    ]
-  },
-  {
-    "id": "d5428a41da5e51dd",
-    "date": "2026-11-22T03:12:57.981414+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "UnrealIRCd labeled-response Bug: Active Exploitation Within 24 Hours of Patch CYBERSEC EXPLOIT",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/unrealircd-labeled-response-bug-active-exploitation-within-24-hours-of-patch",
-    "target": "UnrealIRCd",
-    "type": "Vulnerability",
-    "severity": "Medium",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/unrealircd-labeled-response-bug-active-exploitation-within-24-hours-of-patch"
-      }
-    ]
-  },
-  {
-    "id": "f4b1bcde687200f5",
-    "date": "2026-11-22T03:12:57.981332+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "From Regression Test to PoC: The Abraxas Labs Case on Chrome V8 Maglev CYBERSEC EXPLOIT",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/from-regression-test-to-poc-the-abraxas-labs-case-on-chrome-v8-maglev",
-    "target": "Regression Test PoC",
-    "type": "Vulnerability",
-    "severity": "Medium",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/from-regression-test-to-poc-the-abraxas-labs-case-on-chrome-v8-maglev"
-      }
-    ]
-  },
-  {
-    "id": "1dcf8ccd773dd503",
-    "date": "2026-11-22T02:43:08+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "Hackers Could Execute Commands on WordPress, Email and Print Servers Through Upload2Shell Flaw",
-    "summary": "A flaw in Ghostscript let researchers run commands on WordPress, Roundcube webmail, and Linux print servers through routine file processing. The vulnerability, dubbed Upload2Shell and tracked as CVE-2026-125396, affects upstream Ghostscript releases before 10.08.0. It sits in the software’s Type 1 font loader, but the affected servers did not need to expose Ghostscript directly. Their […] The post Hackers Could Execute Commands on WordPress, Email and Print Servers Through Upload2Shell Flaw appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "A flaw in Ghostscript let researchers run commands on WordPress, Roundcube webmail, and Linux print servers through routine file processing.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://cybersecuritynews.com/upload2shell-flaw/",
-    "target": "Could Execute Commands WordPress",
-    "type": "Vulnerability",
-    "severity": "High",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/upload2shell-flaw/"
-      }
-    ]
-  },
-  {
-    "id": "94c4a2806cc8e28b",
-    "date": "2026-11-22T02:03:18+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "Hackers Exploit Microsoft Entra Connect Health Flaw to Access Admin Emails and Organization Data",
-    "summary": "Attackers exploited a flaw in Microsoft Entra Connect Health to read administrator and technical contact email addresses, along with configuration data from affected organizations. A Microsoft customer notice shared on Reddit describes read-only access to those records, not access to inboxes or email messages. Microsoft fixed the flaw in its cloud service on November 19, […] The post Hackers Exploit Microsoft Entra Connect Health Flaw to Access Admin Emails and Organization Data appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "Attackers exploited a flaw in Microsoft Entra Connect Health to read administrator and technical contact email addresses, along with configuration data from affected organizations.",
-      "Risk: vulnerability/exploitation risk, ISNET vendor relevance",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/",
-    "target": "Exploit Microsoft Entra Connect",
-    "type": "Vulnerability",
-    "severity": "High",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/microsoft-entra-connect-health-flaw/"
-      }
-    ]
-  },
-  {
-    "id": "5377cf547cb96698",
-    "date": "2026-11-22T00:53:02+00:00",
-    "source": "SecurityWeek",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-    "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek .",
-    "article_text": "",
-    "quick_summary": [
-      "The FBI is investigating an apparent hack of a national law enforcement database that it maintains.",
-      "Risk: vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-    "target": "FBI Investigating Apparent Hack",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "SecurityWeek"
-    ],
-    "links": [
-      {
-        "source": "SecurityWeek",
-        "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/"
-      }
-    ]
-  },
-  {
-    "id": "f282bcf01d24ad0e",
-    "date": "2026-11-21T22:59:58+00:00",
-    "source": "BleepingComputer",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-    "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
-    "article_text": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. Rackspace Spot is a cloud platform that allows organizations to deploy and manage containerized applications using Kubernetes. The company disclosed the breach in a notification sent to affected customers and obtained by BleepingComputer, stating that attackers accessed parts of the platform on November 17, 2026, between approximately 00:20 and 22:00 UTC. Rackspace says it learned of the intrusion on November 18 after receiving a customer report and confirmed that the recipient's organization was affected that same day. \"On 17 November 2026 (about 00:20–22:00 UTC), an unauthorized party used leaked credentials to access parts of Rackspace Spot,\" reads the notification. According to Rackspace, the attackers were able to act as legitimate users in some customer organizations, allowing them to create pods in Kubernetes clusters, read Kubernetes Secrets, and list nodes and volumes. Kubernetes Secrets store sensitive information such as passwords, authentication tokens, and API keys that can be used to access databases, cloud services, and other systems. Rackspace warned that the attackers could have read any Secret stored in an affected user's clusters, as well as any Spot API tokens or refresh tokens held by that user. The company says it has since revoked affected tokens and sessions, removed the unauthorized pods, rotated keys, and strengthened access controls and monitoring. Affected customers have been instructed to reissue their Spot API tokens, replace refresh tokens used in automation tools, download fresh Kubernetes configuration files, and rotate credentials stored in their cluster Secrets. Rackspace also advised customers to analyze logs associated with databases, container registries, Git repositories, cloud storage, and third-party services dating back to November 17 to identify possible abuse of exposed credentials. The company shared the following indicators of compromise associated with the attack: BleepingComputer contacted Rackspace to ask how many customers were affected and whether customer data was stolen, but has not received a response. The breach also caused an extended outage of the Rackspace Spot administration console, temporarily preventing customers from managing their clusters and rotating potentially compromised credentials. In a Reddit discussion , Sirish Raghuram, co-founder and Chief Growth Officer of Platform9, which co-developed Rackspace Spot with Rackspace, explained that the company deliberately disabled access while securing its infrastructure. \"I've been instrumental in creating Spot and in its operations to date, and I can tell you that the team and I are incredibly disappointed to have let you down in this way,\" Raghuram said. \"I know you disagree, but we made the decision that shutting all access down and sanitizing the entire environment is what we can do to best protect everyone using Spot.\" After multiple delays, Rackspace announced that service had been fully restored on November 21. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. FBI reportedly hacked again, this time targeting nationwide police database N-able says recent security breach led to major service outage Five warning signs of ransomware breach before encryption or data theft Cloud keys leaked in Docker Hub images are stolen within seconds Cursor confirms security breach led to malicious Claude Code extension Hackers use autonomous AI tool Cairn to find zero-day, take over server Microsoft Entra Connect Health flaw exploited to steal tenant data VMware patches vCenter zero-day exploited in attacks since September Do you really know where your employees keep company passwords? Gain visibility with NordPass Five warning signs of ransomware before encryption or data theft, and how to act on them. Overdue a password health-check? Audit your Active Directory for free Overdue a password health-check? Audit your Active Directory for free Breaking CVEs, attacker AI, real tradecraft. Join Huntress experts live monthly. No pitches, just hacks. Read our posting guidelinese to learn what content is prohibited.",
-    "quick_summary": [
-      "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters.",
-      "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-    "target": "Rackspace Spot Kubernetes",
-    "type": "Ransomware",
-    "severity": "Critical",
-    "sources": [
-      "BleepingComputer"
-    ],
-    "links": [
-      {
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/"
-      }
-    ]
-  },
-  {
-    "id": "cda6a7acd4a9c580",
-    "date": "2026-11-21T18:01:58+00:00",
-    "source": "BleepingComputer",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-    "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
-    "article_text": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. Microsoft Entra Connect Health is a cloud-based monitoring service that allows administrators to monitor the health, performance, and alerts of their on-premises identity infrastructure through the Microsoft Entra admin center. According to a security notification sent to admins yesterday and shared on Reddit , Microsoft discovered the vulnerability in the Entra Connect Health API on November 9, 2026, after it was first introduced on July 23. An investigation determined that the flaw was exploited, allowing unauthorized parties to access tenant and service-monitoring metadata and potentially modify Connect Health monitoring configurations. \"On 20 November 2026, we concluded our investigation and determined that unauthorized read-only access to tenant-level metadata associated with your organization had occurred. We did not identify any unauthorized configuration changes,\" Microsoft said in the notification. Microsoft says the expired certificate was no longer in use but remained in Connect Health storage and was still returned by the API. However, the company says the vulnerability did not expose user passwords, password hashes, authentication tokens, valid cryptographic keys, on-premises server and Active Directory topology details, or Azure subscription information. Microsoft deployed a server-side fix on November 19 to prevent further exploitation and reviewed available telemetry to identify unauthorized API calls affecting customers. The company finished its investigation on November 20 and began notifying affected organizations. Microsoft has not disclosed how many organizations were impacted, but more than a dozen administrators have reported receiving the notification in the Reddit post. Some managed service providers (MSPs) also reported receiving notifications for multiple customer tenants, with one administrator saying the emails arrived hours apart. The notification says no software updates or other customer remediation are required to address the vulnerability. However, Microsoft recommends that organizations alert their security teams to potential targeted phishing and social-engineering attacks that could target the exposed administrator email addresses and tenant information. Organizations are also advised to ensure privileged accounts use phishing-resistant multifactor authentication, review their Connect Health configurations, and examine Microsoft Entra audit and sign-in logs for suspicious activity. Microsoft also published a PowerShell script at https://aka.ms/ConnectHealth/scripts that allows administrators to view the types of tenant metadata that could have been exposed. However, the script displays current configuration values rather than the information that was accessed during the breach. Microsoft has not disclosed who exploited the vulnerability, how many tenants were impacted, or when the attacks first began. When contacted by BleepingComputer, Microsoft confirmed that it had fixed the vulnerability and notified impacted customers. \"We identified and addressed a security issue affecting Microsoft Entra Connect Health that could have resulted in unauthorized access to tenant-level contact and configuration metadata. We deployed a fix on November 19, 2026, and have notified impacted customers through Azure Service Health, providing guidance and support,\" a Microsoft spokesperson told BleepingComputer. Microsoft declined to provide further details about the breach. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day Microsoft October 2026 Patch Tuesday fixes 1,411 flaws, 3 zero-days Microsoft releases Windows 10 KB5126657 extended security update Frontline Education breach exposes school district employee data British Scattered Spider hacker sentenced to 6 years in prison Hackers use autonomous AI tool Cairn to find zero-day, take over server Microsoft announces Windows Server 2028 with hardened security Overdue a password health-check? Audit your Active Directory for free Five war",
-    "quick_summary": [
-      "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant conf",
-      "Risk: credentials/infostealer risk, vulnerability/exploitation risk, ISNET vendor relevance",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-    "target": "Microsoft Entra Connect Health",
-    "type": "Data Leak / Breach",
-    "severity": "Critical",
-    "sources": [
-      "BleepingComputer"
-    ],
-    "links": [
-      {
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/"
-      }
-    ]
-  },
-  {
-    "id": "22434b458ca5f540",
-    "date": "2026-11-21T17:30:41.201359+00:00",
-    "source": "DeafNews",
-    "quality": "Medium",
-    "scope": "Research",
-    "category": "",
-    "title": "PostgreSQL Patches 52 CVEs, But Full Fix Requires Recompiling C Extensions CYBERSEC CRITICAL",
-    "summary": "Discovered from DeafNews page. Open full article for more details.",
-    "article_text": "",
-    "quick_summary": [
-      "Open full article for more details.",
-      "Risk: general cybersecurity update",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://deafnews.it/en/news/cybersecurity/postgresql-patches-52-cves-but-full-fix-requires-recompiling-c-extensions",
-    "target": "PostgreSQL Patches CVEs But",
-    "type": "Vulnerability",
-    "severity": "Critical",
-    "sources": [
-      "DeafNews"
-    ],
-    "links": [
-      {
-        "source": "DeafNews",
-        "url": "https://deafnews.it/en/news/cybersecurity/postgresql-patches-52-cves-but-full-fix-requires-recompiling-c-extensions"
-      }
-    ]
-  },
-  {
-    "id": "254258222334ac42",
-    "date": "2026-11-21T17:24:13+00:00",
-    "source": "Cyber Security News",
-    "quality": "Medium",
-    "scope": "General",
-    "category": "",
-    "title": "MCP Server Security: How to Stop Rogue AI Agents",
-    "summary": "The Model Context Protocol (MCP) lets AI applications connect to external tools, APIs, and business data through a standardized interface. But every MCP server adds another entry point that attackers can target. MCP server security is becoming an important concern as organizations give AI agents access to increasingly sensitive systems. DataDome reported in October 2025 […] The post MCP Server Security: How to Stop Rogue AI Agents appeared first on Cyber Security News .",
-    "article_text": "",
-    "quick_summary": [
-      "The Model Context Protocol (MCP) lets AI applications connect to external tools, APIs, and business data through a standardized interface.",
-      "Risk: general cybersecurity update",
-      "Action: read full article if the vendor/customer/environment is relevant."
-    ],
-    "link": "https://cybersecuritynews.com/mcp-server-security/",
-    "target": "MCP Server",
-    "type": "General Cybersecurity",
-    "severity": "Low",
-    "sources": [
-      "Cyber Security News"
-    ],
-    "links": [
-      {
-        "source": "Cyber Security News",
-        "url": "https://cybersecuritynews.com/mcp-server-security/"
-      }
-    ]
-  },
-  {
-    "id": "79bf9dfc53f86f79",
-    "date": "2026-11-21T15:17:27+00:00",
-    "source": "BleepingComputer",
-    "quality": "High",
-    "scope": "General",
-    "category": "",
-    "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-    "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-    "article_text": "The BADBOX malware botnet has returned following last year's disruptions, generating a record 40 billion fraudulent advertising bid requests per day through infected Android-based devices. According to HUMAN's Satori researchers, who uncovered and disrupted the latest variant, BADBOX 3.0 had grown into the largest documented ad-fraud operation by daily bid request volume. BADBOX was first discovered in early 2023 on a T95 Android TV box bought on Amazon. In December 2024, Germany's cybersecurity agencies warned that the botnet had infected tens of thousands of devices . In March 2025, a large-scale disruption operation took place where HUMAN and Shadowserver cut off more than 500,000 BADBOX 2.0 devices from their control servers, while Google removed 24 apps that spread the malware from Google Play. Google later sued the botnet's operators , saying the BADBOX 2.0 had infected over 10 million Android-based devices by April 2025. However, the previous disruptions didn't stop the BADBOX operators from rebuilding the botnet and setting new records for daily fraudulent advertising bid requests. \"At its height, BADBOX 3.0 accounted for roughly 40 billion bid requests a day and more than 4% of all CTV traffic observed by the Human Defense Platform,\" reports HUMAN . \"BADBOX 3.0's volume was more than three times the volume of the previous record holder, VASTFLUX, and represents a larger peak than the last five years' worth of published Satori investigations combined.\" The modus operandi remains the same: infecting cheap phones, tablets, and streaming TV boxes running the Android Open Source Project (AOSP) with malware that performs ad fraud and traffic proxying. The malware performs ad fraud by playing video ads in hidden windows while impersonating legitimate streaming apps to make the requests appear legitimate. HUMAN also observed fraudulent server-side ad insertion (SSAI) requests that tricked advertisers into believing ads were played on streaming devices, even though no actual device or video ad was involved. A proxying module also enrolled infected devices in one of 11 residential proxy networks without the owners' knowledge or consent. One of those networks, PXYEDGE, was identified as the rebranded successor to IpMoYu, a residential proxy service previously linked to BADBOX 2.0. The researchers say PXYEDGE advertised approximately 200,000 proxy nodes, while their monitoring showed unique connections peaking at around 340,000. HUMAN says some of the ad fraud traffic was also routed through these residential proxies to appear legitimate and evade anti-abuse filters. The researchers linked the malware to a specific Chinese electronics manufacturer through its domains, device-specific checks in the code, a factory-installed TV launcher, and a repository maintainer. The infected devices fetch malware modules from public code repositories, while the same payloads are also mirrored across various hosting platforms for redundancy and to resist takedowns. HUMAN says it also participated in Google's disruption of the related XCPE malware operation earlier this month, which included taking down multiple C2 domains used by BADBOX 3.0. Additionally, one of the malware repositories was taken down, while HUMAN says its systems now filter fraudulent advertising traffic associated with BADBOX 3.0. However, HUMAN warns that the botnet operators are likely to adapt to the latest disruption, as they have done in the past. Users should only buy certified Android devices from reputable manufacturers and ensure that Play Protect is available and active. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Google disrupts million-device XCPE Android malware botnet, bans TV box maker Chrome extensions with 13.4 million installs caught hijacking searches UNM Health ransomware attack disrupts patient care, surgeries Bullhorn takes staffing platform offline to contain cyberattack British Scattered Spider hacker sentenced to 6 years in prison Microsoft announces Windows Server 2028 with hardened security Hackers use autonomous AI tool Cairn to find zero-day, take over server Five warning signs of ransomware before encryption or data theft, and how to act on them. Overdue a password health-check? Audit your Active Directory for free Breaking CVEs, ",
-    "quick_summary": [
-      "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions.",
-      "Risk: ransomware/extortion, credentials/infostealer risk, vulnerability/exploitation risk",
-      "Action: check affected products, patch status, and exposed services."
-    ],
-    "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-    "target": "BADBOX",
-    "type": "Ransomware",
-    "severity": "Critical",
-    "sources": [
-      "BleepingComputer"
-    ],
-    "links": [
-      {
-        "source": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/"
       }
     ]
   }
